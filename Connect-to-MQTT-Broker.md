@@ -6,12 +6,12 @@ However, the broker is protected with user credentials. View the credentials on 
 Our topics are structured as follows:
 **HHZ/room-name/device-name/value**
 
-| Stick No       | Device Name| Value  |
-| ------------- |:-------------:| -----:|
-| 1     | m5stick1 | temperature|
-| 1     | m5stick1 | pressure|
-| 1     | m5stick1 | humidity|
-| 2     | m5stick2 | motion|
-| 3     | m5stick3 | motion|
-| 4     | m5stick4 | motion|
-| 5     | m5stick5 | motion|
+| Stick No       | Device Name|Value  | Description| 
+| ------------- |:-------------:| -----:|-----:|
+| 1     | m5stick1 | temperature| Get room temperature as float value|
+| 1     | m5stick1 | pressure| Get air pressure as integer value|
+| 1     | m5stick1 | humidity| Get air humidity as integer value|
+| 2     | m5stick2 | motion| Recognize motion. 1 = true, 0 = false.|
+| 3     | m5stick3 | motion| Recognize motion. 1 = true, 0 = false.|
+| 4     | m5stick4 | motion| Recognize motion. 1 = true, 0 = false.|
+| 5     | m5stick5 | motion| Recognize motion. 1 = true, 0 = false.|
