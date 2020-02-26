@@ -7,7 +7,7 @@ Our topics are structured as follows:
 **HHZ/room-name/device-name/value**
 
 | Stick No       | Device Name|Value  | Description| 
-| ------------- |:-------------:| -----:|-----:|
+| ------------- |:-------------:|:-----:|:-----:|
 | 1     | m5stick1 | temperature| Get room temperature as float value|
 | 1     | m5stick1 | pressure| Get air pressure as integer value|
 | 1     | m5stick1 | humidity| Get air humidity as integer value|
