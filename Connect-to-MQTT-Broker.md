@@ -22,12 +22,8 @@ _Motion_ values are sent every 3 seconds while _temperature_ , _pressure_ and _h
 1. Direct to /etc/dhcpcd.conf
 2. Edit the file using nano / vi or any editor of your choice.
 3. Insert the following lines into the file.
-`interface wlan0
 
-static ip_address=10.0.103.50/24
-
-
-static routers=10.0.103.1
-
-
-static domain_name_servers=10.0.20.10`
+`interface wlan0`
+`static ip_address=10.0.103.50/24`
+`static routers=10.0.103.1`
+`static domain_name_servers=10.0.20.10`
