@@ -1,5 +1,20 @@
 Use this section to get all information about the MQTT broker. 
 
+## Raspberry Pi setup
+1. Download desired Raspbian Image: [Download Raspbian](https://www.raspberrypi.org/downloads/raspbian/) 
+2. Flash microSD card with the image.
+3. Boot Raspberry Pi and let it install. (Ethernet connection must be present)
+4. Enable WiFi module: 
+4.1. `$ sudo raspi-config`
+4.2. Select _Network Options_
+4.3. Select _Wifi Options_
+4.4. Enter SSID and PW of your access point. 
+
+## Download Mosquitto Broker
+1. `$ apt-get update`
+2. `$ apt-get install mosquitto`
+3. `$ systemctl enable mosquitto`
+
 ## Set a static IP on the Raspberry Pi.
 1. Direct to /etc/dhcpcd.conf
 2. Edit the file using nano / vi or any editor of your choice.
