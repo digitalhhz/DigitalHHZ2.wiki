@@ -15,3 +15,14 @@ Our topics are structured as follows:
 | 3     | m5stick3 | motion| Recognize motion. 1 = true, 0 = false.|
 | 4     | m5stick4 | motion| Recognize motion. 1 = true, 0 = false.|
 | 5     | m5stick5 | motion| Recognize motion. 1 = true, 0 = false.|
+
+_Motion_ values are sent every 3 seconds while _temperature_ , _pressure_ and _humidity_ are sent every 5 seconds. 
+
+## Set static IP on Raspberry
+1. Direct to /etc/dhcpcd.conf
+2. Edit the file using nano / vi or any editor of your choice.
+3. Insert the following lines into the file.
+`interface wlan0
+static ip_address=10.0.103.50/24
+static routers=10.0.103.1
+static domain_name_servers=10.0.20.10`
