@@ -1,4 +1,4 @@
-# This section describes the MQTT broker set up.
+Use this section to get all information about the MQTT broker. 
 
 ## Set a static IP on the Raspberry Pi.
 1. Direct to /etc/dhcpcd.conf
