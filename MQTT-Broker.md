@@ -11,9 +11,9 @@ Use this section to get all information about the MQTT broker.
 4.4. Enter SSID and PW of your access point. 
 
 ## Download Mosquitto Broker
-1. `$ apt-get update`
-2. `$ apt-get install mosquitto`
-3. `$ systemctl enable mosquitto`
+1. `$ sudo apt-get update`
+2. `$ sudo apt-get install mosquitto`
+3. `$ sudo systemctl enable mosquitto`
 
 ## Set a static IP on the Raspberry Pi.
 1. Direct to /etc/dhcpcd.conf
