@@ -31,4 +31,12 @@ The following topics can be used to control the lamp.
 |Dimm lamp | Cmnd/HHZ/125/sonoff/STATUS11/StatusSTS/Dimmer | 1-100|
 |Change Color| cmnd/HHZ/125/sonoff/STATUS11/StatusSTS/HSBColor | 0,0,0|  
 
-Use 
+Use a HSB color code creator to specify the desired color.
+
+**Node Red Image einfügen**
+
+We used one node that subscribes to HHZ/125/m5stick1/temperature. According to the received temperature value we publish to cmnd/HHZ/125/sonoff/STATUS11/StatusSTS/HSBColor.  
+
+* If temp < 20 then blue (180,100,100)
+* If temp > 26 then red (0,100,100)
+* If temp between 20 and 26 bluegreen (150,100,100)
