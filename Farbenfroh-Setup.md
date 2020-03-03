@@ -22,3 +22,13 @@ Access the Node-Red dashboard at: <pi-IP>:1880.
 7. Check the logs of the broker or of the lamp if the connection to the broker has been established.
 
 ## Node-Red Flow
+
+The following topics can be used to control the lamp.
+
+| Command      | Topic| Payload Example |
+| ------------- |------|-----|
+|Switch lamp on and off| Cmnd/HHZ/<roomNo>/sonoff/POWER| On, Off|
+|Dimm lamp | Cmnd/HHZ/125/sonoff/STATUS11/StatusSTS/Dimmer | 1-100|
+|Change Color| cmnd/HHZ/125/sonoff/STATUS11/StatusSTS/HSBColor | 0,0,0|  
+
+Use 
