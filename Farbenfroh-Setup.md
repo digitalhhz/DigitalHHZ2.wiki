@@ -7,7 +7,7 @@ We changed the setup by using the MQTT protocol instead of HTTP requests and by 
 For the lastest information about Node-Red access: [Official Node Red Docs](https://nodered.org/docs/getting-started/raspberrypi)
 
 ### Node-Red Installation
-Execute the following script
+Execute the following script:  
 `bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)`
 
 Access the Node-Red dashboard at: <pi-IP>:1880.
