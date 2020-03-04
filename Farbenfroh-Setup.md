@@ -46,7 +46,7 @@ Use a HSB color code creator to specify the desired color.
 
 Our Node-Red flow for the temperature visualization looks like this:
 ![NodeRedFlow](https://user-images.githubusercontent.com/28951191/75892067-047e0e80-5e31-11ea-8576-93307af60d90.png)
-[[images/NodeRedFlow.png]]
+
 
 We used one node that subscribes to HHZ/125/m5stick1/temperature. According to the received temperature value we publish to cmnd/HHZ/125/tasmotaTemp/STATUS11/StatusSTS/HSBColor to change the color. 
 
