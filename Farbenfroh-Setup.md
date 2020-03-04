@@ -33,7 +33,7 @@ The following topics can be used to control the lamp.
 
 Use a HSB color code creator to specify the desired color.
 
-**Node Red Image einfügen**
+[Image1](file:///C:/Users/vealv/OneDrive%20-%20Hewlett%20Packard%20Enterprise/HHZ/Project-I/Digital_HHZ-Repo/NodeRedFlow.png)
 
 We used one node that subscribes to HHZ/125/m5stick1/temperature. According to the received temperature value we publish to cmnd/HHZ/125/sonoff/STATUS11/StatusSTS/HSBColor.  
 
