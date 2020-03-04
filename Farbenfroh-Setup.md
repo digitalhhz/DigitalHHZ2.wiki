@@ -21,21 +21,33 @@ Access the Node-Red dashboard at: <pi-IP>:1880.
 6. Under _Configuration_ > _Configure MQTT_ enter the MQTT Broker credentials
 7. Check the logs of the broker or of the lamp if the connection to the broker has been established.
 
-## Node-Red Flow
+## Tasmota MQTT Topics and Commands
 
-The following topics can be used to control the lamp.
+We used three lamps to visualize the room conditions. 
+
+|Lamp type | MQTT Topic|
+|----------|-----------|
+|Temperature|hhz/125/tasmotaTemp|
+|Air pressure|hhz/125/tasmotaPres|
+|Humidity|hhz/125/tasmotaHum|
+ 
+To control the lamps with MQTT the following commands including payloads can be sent. 
 
 | Command      | Topic| Payload Example |
 | ------------- |------|-----|
-|Switch lamp on and off| Cmnd/HHZ/<roomNo>/sonoff/POWER| On, Off|
-|Dimm lamp | Cmnd/HHZ/125/sonoff/STATUS11/StatusSTS/Dimmer | 1-100|
-|Change Color| cmnd/HHZ/125/sonoff/STATUS11/StatusSTS/HSBColor | 0,0,0|  
+|Switch lamp on and off| Cmnd/HHZ/125/tasmotaTemp/POWER| On, Off|
+|Dimm lamp | Cmnd/HHZ/125/tasmotaTemp/STATUS11/StatusSTS/Dimmer | 1-100|
+|Change Color| cmnd/HHZ/125/tasmotaTemp/STATUS11/StatusSTS/HSBColor | 0,0,0|  
 
 Use a HSB color code creator to specify the desired color.
 
+
+## Node-Red Flow
+
+Our Node-Red flow for the temperature visualization looks like this:
 ![NodeRedFlow](https://user-images.githubusercontent.com/28951191/75892067-047e0e80-5e31-11ea-8576-93307af60d90.png)
 
-We used one node that subscribes to HHZ/125/m5stick1/temperature. According to the received temperature value we publish to cmnd/HHZ/125/sonoff/STATUS11/StatusSTS/HSBColor.  
+We used one node that subscribes to HHZ/125/m5stick1/temperature. According to the received temperature value we publish to cmnd/HHZ/125/tasmotaTemp/STATUS11/StatusSTS/HSBColor to change the color. 
 
 * If temp < 20 then blue (180,100,100)
 * If temp > 26 then red (0,100,100)
