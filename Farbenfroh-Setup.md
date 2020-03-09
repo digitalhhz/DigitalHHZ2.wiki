@@ -35,9 +35,9 @@ To control the lamps with MQTT the following commands including payloads can be 
 
 | Command      | Topic| Payload Example |
 | ------------- |------|-----|
-|Switch lamp on and off| Cmnd/HHZ/125/tasmotaTemp/POWER| On, Off|
-|Dimm lamp | Cmnd/HHZ/125/tasmotaTemp/STATUS11/StatusSTS/Dimmer | 1-100|
-|Change Color| cmnd/HHZ/125/tasmotaTemp/STATUS11/StatusSTS/HSBColor | 0,0,0|  
+|Switch lamp on and off| cmnd/hhz/125/tasmotaTemp/POWER| On, Off|
+|Dimm lamp | cmnd/hhz/125/tasmotaTemp/STATUS11/StatusSTS/Dimmer | 1-100|
+|Change Color| cmnd/hhz/125/tasmotaTemp/STATUS11/StatusSTS/HSBColor | 0,0,0|  
 
 Use a HSB color code creator to specify the desired color.
 
@@ -47,7 +47,7 @@ Use a HSB color code creator to specify the desired color.
 Our Node-Red flow for the temperature visualization looks like this:
 [[Images/NodeRedFlow.png]]
 
-We used one node that subscribes to HHZ/125/m5stick1/temperature. According to the received temperature value we publish to cmnd/HHZ/125/tasmotaTemp/STATUS11/StatusSTS/HSBColor to change the color. 
+We used one node that subscribes to hhz/125/m5stick1/temperature. According to the received temperature value we publish to cmnd/hhz/125/tasmotaTemp/STATUS11/StatusSTS/HSBColor to change the color. 
 
 * If temp < 20 then blue (180,100,100)
 * If temp > 26 then red (0,100,100)
