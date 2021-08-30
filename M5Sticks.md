@@ -3,3 +3,9 @@
 ## ENV-HAT
 
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/ENV_HAT/ENV_HAT.png)
+
+## Window-Contact
+
+## Vibration-Sensor
+
+## Gesture-Sensor
