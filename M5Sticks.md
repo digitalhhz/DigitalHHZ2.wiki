@@ -10,4 +10,6 @@
 
 ## Vibration-Sensor
 
+![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/vibration_sensor/vibration_sensor.png)
+
 ## Gesture-Sensor
