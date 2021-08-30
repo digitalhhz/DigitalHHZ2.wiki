@@ -6,6 +6,8 @@
 
 ## Window-Contact
 
+![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/windowContact/Window_Contact.png)
+
 ## Vibration-Sensor
 
 ## Gesture-Sensor
