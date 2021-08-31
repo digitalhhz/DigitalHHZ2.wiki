@@ -40,7 +40,18 @@ For example:
 **payload:** `{"deviceid": "M5stick-1", "timestamp": "2021-08-01T09:00:22.0500z", "SI": "%", "value": 35}`
 
 Be aware that topics are case-sensitive. [See MQTT-Spec](http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html#_Toc398718109)
+**NEW**
+| Type | Stick ID       | Room|Location  | Sensor| 
+| ------- | ------------- |-------------|-----|-----|
+| M5Stick | 1     | 229 | officeAreaDesk1| Vibrations|
+| M5Stick | 10    | 229| workingPlaceTv| ENV|
+| M5Stick | 11    | 229| entryAreaDoor| Gesture|
+| M5Stick | 12    | 229| sittingAreaLamp| ENV|
+| M5Stick | 13    | 229| sittingAreaPillar| ENV|
+| M5Stick | 14    | 229 | window1| Contact|
 
+
+**OLD**
 | Stick No       | Device Name|Value  | Description| 
 | ------------- |-------------|-----|-----|
 | 1     | m5stick1 | temperature| Get room temperature as float value|
