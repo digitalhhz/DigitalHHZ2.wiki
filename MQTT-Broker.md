@@ -67,6 +67,8 @@ Be aware that topics are case-sensitive. [See MQTT-Spec](http://docs.oasis-open.
 | M5Stick | 13    | 229| sittingAreaPillar| ENV|
 | M5Stick | 14    | 229 | window1| Contact|
 
+_Motion_, _Gesture_, _Vibrations_ and _Contact_ values are sent if value changes, while _temperature_ and _humidity_ are sent every 30 seconds.
+
 
 **OLD**
 | Stick No       | Device Name|Value  | Description| 
