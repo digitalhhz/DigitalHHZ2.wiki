@@ -32,6 +32,8 @@ However, the broker is protected with user credentials. View the credentials on 
 
 Our topics are structured as follows:
 **DHHZ/room-number/location/device-type/sensor-type**
+The payload is formatted as JSON and has the following key words:
+**deviceid ; timestamp ; SI ; value **
 
 Be aware that topics are case-sensitive. [See MQTT-Spec](http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html#_Toc398718109)
 
