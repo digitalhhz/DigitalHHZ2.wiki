@@ -39,6 +39,23 @@ For example:
 **topic:** `DHHZ/229/sittingArea/M5stick/humidity`
 **payload:** `{"deviceid": "M5stick-1", "timestamp": "2021-08-01T09:00:22.0500z", "SI": "%", "value": 35}`
 
+### Possible device-types:
+* M5stick
+* zigbee
+* raspberryOne
+* raspberryPi
+
+### Possible sensor-types:
+| **Sensor** **type** | **SI-unit** |
+| ----------- | ------- |
+| humidity    | %       |
+| temperature | °C      |
+| gesture     | None    |
+| vibration   | m/s²    |
+| motion      | bool    |
+| brightness  | lm      |
+| contact     | bool    |
+
 Be aware that topics are case-sensitive. [See MQTT-Spec](http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html#_Toc398718109)
 **NEW**
 | Type | Stick ID       | Room|Location  | Sensor| 
