@@ -31,7 +31,7 @@ We set up a static IP on our Raspberry Pi. The Broker IP is 10.0.103.50.
 However, the broker is protected with user credentials. View the credentials on our Google Drive.  
 
 Our topics are structured as follows:
-**hhz/room-name/device-name/value**
+**DHHZ/room-number/location/device-type/sensor-type**
 
 Be aware that topics are case-sensitive. [See MQTT-Spec](http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html#_Toc398718109)
 
