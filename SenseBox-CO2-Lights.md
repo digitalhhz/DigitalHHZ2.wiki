@@ -7,7 +7,7 @@ Below, the implementation of the firmware is explained followed by instructions 
 
 # Firmware
 ## Explanations
-The firmware was developped using the [Arduino IDE](https://www.arduino.cc/en/software) in conjunction with the [SenseBox SAMD Boards Support-Package](https://en.docs.sensebox.de/arduino/board-support-package-installieren/) and the following libraries:
+The firmware for the SenseBox CO2 Lights was developped using the [Arduino IDE](https://www.arduino.cc/en/software) in conjunction with the [SenseBox SAMD Boards Support-Package](https://en.docs.sensebox.de/arduino/board-support-package-installieren/) and the following libraries:
 * [SparkFun SCD30 Arduino Library](https://www.arduino.cc/reference/en/libraries/sparkfun-scd30-arduino-library/) for the CO2 and temperature sensors
 * [Adafruit MQTT Library](https://www.arduino.cc/reference/en/libraries/adafruit-mqtt-library/) for the MQTT functionality
 * [Adafruit GFX Library](https://www.arduino.cc/reference/en/libraries/adafruit-gfx-library/) and [Adafruit SSD1306 Library](https://www.arduino.cc/reference/en/libraries/adafruit-ssd1306/) for the OLED-Display
@@ -20,7 +20,7 @@ The firmware was developped using the [Arduino IDE](https://www.arduino.cc/en/so
 # How to use
 ## Setup
 ## Necessary adjustments
-For your SenseBox to be integrated into the DHHZ infrastructure it is necessary to adjust [the following macros](Parameters) according to your SenseBox' Wifi and MQTT connections and its location. Additionally, there is a mandatory change to the ezTime library which is explained in the [ezTime section](#ezTime).
+For your SenseBox CO2 Light to be integrated into the DHHZ infrastructure it is necessary to adjust [the following macros](Parameters) according to your SenseBox' Wifi and MQTT connections and its location. Additionally, there is a mandatory change to the ezTime library which is explained in the [ezTime section](#ezTime).
 ### Parameters
 WiFi defines
 * `#define WIFI_SSID  "your_wifi_ssid"`
