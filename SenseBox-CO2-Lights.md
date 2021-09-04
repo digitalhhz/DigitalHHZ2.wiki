@@ -48,6 +48,12 @@ MQTT topic defines
 * `#define LOC_MICRO  "your_location"`
 
 ### ezTime
-In the ezTime library header file the `EZTIME_CACHE_EEPROM` macro must be undefined. To do so navigate to the ezTime source directory in your Arduino library directory (/"your_username"/documents/Arduino/libraries/ezTime/src) and open the header-file "ezTime.h" in an editor of your choice. Then just comment out line 23 `#define EZTIME_CACHE_EEPROM` and, if applicable, line 24 `#define EZTIME_CACHE_NVS` and save the file. You are now ready to compile your Arduino SenseBox CO2 Light firmware.
+In the ezTime library header file the `EZTIME_CACHE_EEPROM` macro must be undefined. To do so 
+* navigate to the ezTime source directory in your Arduino library directory (/Arduino/libraries/ezTime/src)
+* open the header-file "ezTime.h" in an editor of your choice
+* comment out line 23 `#define EZTIME_CACHE_EEPROM` and line 24 `#define EZTIME_CACHE_NVS`
+* save the file
+
+You are now ready to compile your Arduino SenseBox CO2 Light firmware.
 
 ## Upload
