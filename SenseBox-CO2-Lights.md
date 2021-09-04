@@ -7,9 +7,17 @@ Below, the implementation of the firmware is explained followed by instructions 
 
 # Firmware
 ## Explanations
+The firmware was developped using the [Arduino IDE](https://www.arduino.cc/en/software) in conjunction with the [SenseBox SAMD Boards Support-Package](https://en.docs.sensebox.de/arduino/board-support-package-installieren/) and the following libraries:
+* [SparkFun SCD30 Arduino Library](https://www.arduino.cc/reference/en/libraries/sparkfun-scd30-arduino-library/) for the CO2 and temperature sensors
+* [Adafruit MQTT Library](https://www.arduino.cc/reference/en/libraries/adafruit-mqtt-library/) for the MQTT functionality
+* [Adafruit GFX Library](https://www.arduino.cc/reference/en/libraries/adafruit-gfx-library/) and [Adafruit SSD1306 Library](https://www.arduino.cc/reference/en/libraries/adafruit-ssd1306/) for the OLED-Display
+* [Adafruit NeoPixel Library](https://www.arduino.cc/reference/en/libraries/adafruit-neopixel/) for the LED
+* [ArduinoJson Library](https://www.arduino.cc/reference/en/libraries/arduinojson/) for the MQTT payload
+* [EzTime Library](https://www.arduino.cc/reference/en/libraries/eztime/) for the timestamp used in the MQTT publishings
+
 ## Flowchart
 
-#How to use
+# How to use
 ## Setup
 ## Parameters
 ## Upload
