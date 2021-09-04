@@ -19,5 +19,21 @@ The firmware was developped using the [Arduino IDE](https://www.arduino.cc/en/so
 
 # How to use
 ## Setup
-## Parameters
+## Necessary adjustments
+For your SenseBox to be integrated into the DHHZ infrastructure it is necessary to adjust [the following macros](Parameters) according to your SenseBox' Wifi and MQTT connections and its location. Additionally, there is a mandatory change to the ezTime library which is explained in the [ezTime section](#ezTime).
+### Parameters
+WiFi defines
+* `#define WIFI_SSID  "your_wifi_ssid"`
+* `#define WIFI_PW    "your_wifi_password"`
+
+MQTT defines
+* `#define SERVER     "your_mqtt_server"`
+* `#define USERNAME   "your_username"`
+* `#define PASS       "your_password"`
+
+MQTT topic defines
+* `#define LOC_MACRO  "your_room_no"`
+* `#define LOC_MICRO  "your_location"`
+
+### ezTime
 ## Upload
