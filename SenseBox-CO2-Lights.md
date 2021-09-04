@@ -7,7 +7,8 @@ Below, the implementation of the firmware is explained followed by instructions 
 
 # Firmware
 ## Explanations
-The aforementioned [online blockly platform](https://blockly.sensebox.de/) in its beta version does not yet offer full support for publishing MQTT messages and using custom MQTT topics. Therefore, the firmware for the SenseBox CO2 Lights was developped using the [Arduino IDE](https://www.arduino.cc/en/software) in conjunction with the [SenseBox SAMD Boards Support-Package](https://en.docs.sensebox.de/arduino/board-support-package-installieren/) and the following libraries:
+The aforementioned [online blockly platform](https://blockly.sensebox.de/) in its beta version does not yet offer full support for publishing MQTT messages and using custom MQTT topics. Therefore, the firmware for the SenseBox CO2 Lights was developped using the [Arduino IDE](https://www.arduino.cc/en/software) in conjunction with the [SenseBox SAMD Boards Support-Package](https://en.docs.sensebox.de/arduino/board-support-package-installieren/) and below libraries.
+## Libraries
 * [SparkFun SCD30 Arduino Library](https://www.arduino.cc/reference/en/libraries/sparkfun-scd30-arduino-library/) for the CO2 and temperature sensors
 * [Adafruit MQTT Library](https://www.arduino.cc/reference/en/libraries/adafruit-mqtt-library/) for the MQTT functionality
 * [Adafruit GFX Library](https://www.arduino.cc/reference/en/libraries/adafruit-gfx-library/) and [Adafruit SSD1306 Library](https://www.arduino.cc/reference/en/libraries/adafruit-ssd1306/) for the OLED-Display
@@ -24,6 +25,12 @@ To assemble your SenseBox CO2 Light follow [these instructions](https://docs.sen
 
 Note: See [this page](https://en.docs.sensebox.de/hardware/bee-wifi/) to test your Wifi-BEE module's Wifi connection and, if required, update its firmware version.
 ## Setup
+1. Download the Arduino IDE from the [Arduino downloads page](https://www.arduino.cc/en/software)
+2. Install the [SenseBox SAMD Boards support-package](https://en.docs.sensebox.de/arduino/board-support-package-installieren/)
+3. Install the Arduino libraries referenced in [the Libraries section](Libraries)
+4. Download the source code from --- LINK REQUIRED --- and open it in the Arduino IDE
+5. Follow the steps described in [the necessary adjustments](Necessary-adjustments) and [the upload](Upload) sections
+
 ## Necessary adjustments
 For your SenseBox CO2 Light to be integrated into the DHHZ infrastructure it is necessary to adjust [the following macros](Parameters) according to your SenseBox' Wifi and MQTT connections and its location. Additionally, there is a mandatory change to the ezTime library which is explained in the [ezTime section](#ezTime).
 ### Parameters
