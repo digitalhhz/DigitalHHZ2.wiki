@@ -1,9 +1,9 @@
 # Overview
 [SenseBox CO2 Lights](https://sensebox.de/en/products-co2.html) are easy-to-use DIY kits to build a CO2-Light, targeted at educational use cases. Consisting of a microcontroller unit, CO2 and temperature sensors, an OLED-Display, and a LED-board, their hardware is easy to assemble and start up. To allow for low-code firmware development, an [online blockly platform](https://blockly.sensebox.de/) is offered.
 
-In the DigitalHHZ project, SenseBox CO2 Lights are distributed to multiple locations throughout the building as CO2-lights, while also publishing their CO2 concentration and temperature values to the database via MQTT.
+In the DigitalHHZ project, SenseBox CO2 Lights are mounted with the [Wifi-BEE module]. The devices are then distributed to multiple locations throughout the Herman-Hollerith-Center building as CO2-lights, while also publishing their CO2 concentration and temperature values to the DHHZ-database via MQTT.
 
-Below, the implementation of the firmware is explained followed by instructions on its usage, including information on setting up the IDE, adjusting parameters and flashing the firmware to the SenseBox device.
+Below, the implementation of the firmware is explained followed by instructions on its usage, including information on assembling the device, setting up the IDE, adjusting parameters and flashing the firmware to the SenseBox CO2 Light.
 
 # Firmware
 ## Explanations
@@ -18,6 +18,11 @@ The aforementioned [online blockly platform](https://blockly.sensebox.de/) in it
 ## Flowchart
 
 # How to use
+The following section provides information on how to [assemble your SenseBox CO2 Light](Assembly), [setup your Arduino IDE](Setup), [make adjustments in the code](Necessary-Adjustments), and [upload your firmware to your SenseBox CO2 Light](Upload).
+## Assembly
+To assemble your SenseBox CO2 Light follow [these instructions](https://docs.sensebox.de/hardware/sets-co2-ampel/) (English version not available). In addition to the given descriptions mount your Wifi-BEE module onto the **XBEE-1**-slot.
+
+Note: See [this page](https://en.docs.sensebox.de/hardware/bee-wifi/) to test your Wifi-BEE module's Wifi connection and, if required, update its firmware version.
 ## Setup
 ## Necessary adjustments
 For your SenseBox CO2 Light to be integrated into the DHHZ infrastructure it is necessary to adjust [the following macros](Parameters) according to your SenseBox' Wifi and MQTT connections and its location. Additionally, there is a mandatory change to the ezTime library which is explained in the [ezTime section](#ezTime).
