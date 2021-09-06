@@ -23,10 +23,12 @@ Implements the [NTP](https://en.wikipedia.org/wiki/Network_Time_Protocol) and Wi
 * [WiFiUdp.h](https://github.com/espressif/arduino-esp32/blob/master/libraries/WiFi/src/WiFiUdp.h) for UDP connections. 
 * [dislpay.h](https://www.arduino.cc/en/reference/wire) for displaying information on the screen. 
 ### jsonString.h
-Implements functions to create json strings as payload for the MQTT messages. 
+Implements functions to create json strings as payload for the MQTT messages.
+ 
 ### display.h
 Implements some basic function to print information on the display.
-
+#### Libraries
+* [M5StickC.h](https://platformio.org/lib/show/6246/M5StickC) for the hardware dependencies. 
 ## ENV-HAT
 
 ## Libraries
