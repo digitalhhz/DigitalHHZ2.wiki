@@ -14,6 +14,14 @@ The aforementioned [PlatformIO](https://platformio.org/) is a platform for embed
 ## Submodules
 ### MQTTClient.h
 Implements the [NTP](https://en.wikipedia.org/wiki/Network_Time_Protocol) and WiFi connection, and the MQTT client for publishing messages to the MQTT Broker.
+#### Libraries
+* [PubSubClient.h](https://platformio.org/lib/show/89/PubSubClient) for MQTT messaging. 
+* [WiFi.h](https://www.arduino.cc/en/Reference/WiFi) for the WiFi connection. 
+* [Esp.h](https://github.com/espressif/arduino-esp32/blob/master/cores/esp32/Esp.h) for the hardware dependencies. 
+* [NTPClient.h](https://platformio.org/lib/show/551/NTPClient) for the time server connection. 
+* [ezTime.h](https://platformio.org/lib/show/5751/ezTime) for formatted time and date strings. 
+* [WiFiUdp.h](https://github.com/espressif/arduino-esp32/blob/master/libraries/WiFi/src/WiFiUdp.h) for UDP connections. 
+* [dislpay.h](https://www.arduino.cc/en/reference/wire) for displaying information on the screen. 
 ### jsonString.h
 Implements functions to create json strings as payload for the MQTT messages. 
 ### display.h
