@@ -1,7 +1,7 @@
 # M5Sticks
 
 # Overview
-[M5StickC](https://shop.m5stack.com/products/stick-c?variant=17203451265114) is a mini M5Stack, powered by ESP32. It is a portable, easy-to-use, open source, IoT development board. For programming the M5StickCs are different platforms available, as UIFlow, MicroPython, Arduino. In this project PlatformIO was used to program the devicesin c++.
+[M5StickC](https://shop.m5stack.com/products/stick-c?variant=17203451265114) is a mini M5Stack, powered by ESP32. It is a portable, easy-to-use, open source, IoT development board. For programming the M5StickCs are different platforms available, as UIFlow, MicroPython and Arduino. In this project PlatformIO was used to program the devices in c++.
 
 In the DigitalHHZ project, M5StickC are mounted with different sonsor types, like temperature, humidity, gesture, etc. The devices are then distributed to multiple locations throughout the Herman-Hollerith-Center building, to publishing their sensor data to the DHHZ-database via MQTT for condition monitoring.
 
@@ -9,7 +9,7 @@ Below, the implementation of the firmware is explained followed by instructions 
 
 # Firmware
 ## Explanations
-The aforementioned [online blockly platform](https://blockly.sensebox.de/) in its beta version does not yet offer full support for publishing MQTT messages and using custom MQTT topics. Therefore, the firmware for the SenseBox CO2 Lights was developped using the [Arduino IDE](https://www.arduino.cc/en/software) in conjunction with the [SenseBox SAMD Boards Support-Package](https://en.docs.sensebox.de/arduino/board-support-package-installieren/) and below libraries.
+The aforementioned [PlatformIO](https://platformio.org/) is a platform for embedded development on different types of micro controller. Therefore, the firmware for the SenseBox CO2 Lights was developped using the [Arduino IDE](https://www.arduino.cc/en/software) in conjunction with the [SenseBox SAMD Boards Support-Package](https://en.docs.sensebox.de/arduino/board-support-package-installieren/) and below libraries.
 ## Libraries
 * [SparkFun SCD30 Arduino Library](https://www.arduino.cc/reference/en/libraries/sparkfun-scd30-arduino-library/) for the CO2 and temperature sensors
 * [Adafruit MQTT Library](https://www.arduino.cc/reference/en/libraries/adafruit-mqtt-library/) for the MQTT functionality
