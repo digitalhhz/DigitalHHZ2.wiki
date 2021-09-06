@@ -9,16 +9,28 @@ Below, the implementation of the firmware is explained followed by instructions 
 
 # Firmware
 ## Explanations
-The aforementioned [PlatformIO](https://platformio.org/) is a platform for embedded development on different types of micro controller. Therefore, the firmware for the SenseBox CO2 Lights was developped using the [Arduino IDE](https://www.arduino.cc/en/software) in conjunction with the [SenseBox SAMD Boards Support-Package](https://en.docs.sensebox.de/arduino/board-support-package-installieren/) and below libraries.
+The aforementioned [PlatformIO](https://platformio.org/) is a platform for embedded development on different types of micro controller. Therefore, the firmware for the M5StickCs was developped using the [CLion IDE](https://www.jetbrains.com/de-de/clion/) in conjunction with the [PlatformIO Plugin](https://plugins.jetbrains.com/plugin/13922-platformio-for-clion). A separate firmware was developed for each sensor type, only the Wifi connection and the MQTT communication is similar.
+
+## Submodules
+### MQTTClient.h
+Implements the [NTP](https://en.wikipedia.org/wiki/Network_Time_Protocol) and WiFi connection, and the MQTT client for publishing messages to the MQTT Broker.
+### jsonString.h
+Implements functions to create json strings as payload for the MQTT messages. 
+### display.h
+Implements some basic function to print information on the display.
+
+## ENV-HAT
+
 ## Libraries
-* [SparkFun SCD30 Arduino Library](https://www.arduino.cc/reference/en/libraries/sparkfun-scd30-arduino-library/) for the CO2 and temperature sensors
-* [Adafruit MQTT Library](https://www.arduino.cc/reference/en/libraries/adafruit-mqtt-library/) for the MQTT functionality
-* [Adafruit GFX Library](https://www.arduino.cc/reference/en/libraries/adafruit-gfx-library/) and [Adafruit SSD1306 Library](https://www.arduino.cc/reference/en/libraries/adafruit-ssd1306/) for the OLED-Display
+* [M5StickC.h](https://platformio.org/lib/show/6246/M5StickC) for the hardware dependencies. 
+* [Wire.h](https://www.arduino.cc/en/reference/wire) for the I2C communication. 
+* [DHT12.h](https://platformio.org/lib/show/5554/DHT12) for temperature and humidity sensor DHT12.
 * [Adafruit NeoPixel Library](https://www.arduino.cc/reference/en/libraries/adafruit-neopixel/) for the LED
 * [ArduinoJson Library](https://www.arduino.cc/reference/en/libraries/arduinojson/) for the MQTT payload
 * [EzTime Library](https://www.arduino.cc/reference/en/libraries/eztime/) for the timestamp used in the MQTT publishings
 
 ## Flowchart
+![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/ENV_HAT/ENV_HAT.png)
 
 # How to use
 The following section provides information on how to [assemble your SenseBox CO2 Light](Assembly), [setup your Arduino IDE](Setup), [make adjustments in the code](Necessary-Adjustments), and [upload your firmware to your SenseBox CO2 Light](Upload).
