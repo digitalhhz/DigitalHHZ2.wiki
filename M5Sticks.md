@@ -11,6 +11,14 @@ Below, the implementation of the firmware is explained followed by instructions 
 ## Explanations
 The aforementioned [PlatformIO](https://platformio.org/) is a platform for embedded development on different types of micro controller. Therefore, the firmware for the M5StickCs was developped using the [CLion IDE](https://www.jetbrains.com/de-de/clion/) in conjunction with the [PlatformIO Plugin](https://plugins.jetbrains.com/plugin/13922-platformio-for-clion). A separate firmware was developed for each sensor type, only the Wifi connection and the MQTT communication is similar.
 
+For each sensor firmware, one have to define the WiFi and MQTT credentials as following:<br>
+`const char* SSID = "SSID";`<br>
+`const char* PSK = "password";`<br>
+`const char * MQTT_BROKER = "broker/address";`<br>
+`const char * BROKER_PSK = "password";`<br>
+`const char * BROKER_USER = "user";`<br>
+`const unsigned int port = 1883;`<br>
+
 ## Submodules
 ### MQTTClient.h
 Implements the [NTP](https://en.wikipedia.org/wiki/Network_Time_Protocol) and WiFi connection, and the MQTT client for publishing messages to the MQTT Broker.
@@ -42,18 +50,8 @@ Implements some basic function to print information on the display.
 ## Flowchart
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/ENV_HAT/ENV_HAT.png)
 
-# How to use
-The following section provides information on how to [assemble your SenseBox CO2 Light](Assembly), [setup your Arduino IDE](Setup), [make adjustments in the code](Necessary-Adjustments), and [upload your firmware to your SenseBox CO2 Light](Upload).
-## Assembly
-To assemble your SenseBox CO2 Light follow [these instructions](https://docs.sensebox.de/hardware/sets-co2-ampel/) (English version not available). In addition to the given descriptions mount your Wifi-BEE module onto the **XBEE-1**-slot.
-
-Note: See [this page](https://en.docs.sensebox.de/hardware/bee-wifi/) to test your Wifi-BEE module's Wifi connection and, if required, update its firmware version.
-## Setup
-1. Download the Arduino IDE from the [Arduino downloads page](https://www.arduino.cc/en/software)
-2. Install the [SenseBox SAMD Boards support-package](https://en.docs.sensebox.de/arduino/board-support-package-installieren/)
-3. Install the Arduino libraries referenced in [the Libraries section](Libraries)
-4. Download the source code from --- LINK REQUIRED --- and open it in the Arduino IDE
-5. Follow the steps described in [the necessary adjustments](Necessary-adjustments) and [the upload](Upload) sections
+## Firmware ENV-HAT
+In the firmware of the ENV-Hat, one have to define WiFi and MQTT credentials 
 
 ## Necessary adjustments
 For your SenseBox CO2 Light to be integrated into the DHHZ infrastructure it is necessary to adjust [the following macros](Parameters) according to your SenseBox' Wifi and MQTT connections and its location. Additionally, there is a mandatory change to the ezTime library which is explained in the [ezTime section](#ezTime).
