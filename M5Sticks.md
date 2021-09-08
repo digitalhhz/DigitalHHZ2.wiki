@@ -56,7 +56,7 @@ In the main thread it is checked if new data is available. If it is, the data wi
 ## Libraries
 * [M5StickC.h](https://platformio.org/lib/show/6246/M5StickC) for the hardware dependencies. 
 * [Wire.h](https://www.arduino.cc/en/reference/wire) for the I2C communication. 
-* [vibrationSensor.h](https://platformio.org/lib/show/5554/DHT12) to set the GPIO and read the vibration value.
+* [vibrationSensor.h](https://platformio.org/lib/show/5554/DHT12) to setup the GPIO and read the vibration value.
 
 ## Flowchart vibration sensor
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/vibration_sensor/vibration_sensor.png)
