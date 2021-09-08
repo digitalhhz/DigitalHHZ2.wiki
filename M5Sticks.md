@@ -47,11 +47,13 @@ Implements some basic function to print information on the display.
 * [ArduinoJson Library](https://www.arduino.cc/reference/en/libraries/arduinojson/) for the MQTT payload
 * [EzTime Library](https://www.arduino.cc/reference/en/libraries/eztime/) for the timestamp used in the MQTT publishings
 
-## Flowchart
+## Flowchart ENV-Hat
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/ENV_HAT/ENV_HAT.png)
 
-## Firmware ENV-HAT
-In the firmware of the ENV-Hat, one have to define WiFi and MQTT credentials 
+## Firmware ENV-Hat
+As shown in the flowchart of the ENV-Hat, the firmware starts to set up the components like the display, GPIOs and the WiFi. In addition, a new thread will be started, which reads the temperature and humidity data periodically every 30 seconds. 
+
+In the main thread it is checked if new data is available. If it is the data will be published over MQTT, if not the main thread will sleep for two seconds.
 
 ## Necessary adjustments
 For your SenseBox CO2 Light to be integrated into the DHHZ infrastructure it is necessary to adjust [the following macros](Parameters) according to your SenseBox' Wifi and MQTT connections and its location. Additionally, there is a mandatory change to the ezTime library which is explained in the [ezTime section](#ezTime).
