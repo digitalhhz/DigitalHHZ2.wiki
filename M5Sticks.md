@@ -48,13 +48,17 @@ Implements some basic function to print information on the display.
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/ENV_HAT/ENV_HAT.png)
 
 ## Firmware ENV-Hat
-As shown in the flowchart of the ENV-Hat, the firmware starts to set up the components like the display, GPIOs and the WiFi. In addition, a new thread will be started, which reads the temperature and humidity data periodically every 30 seconds. 
+As shown in the flowchart of the ENV-Hat, the firmware starts to set up the components like the display, GPIOs and the WiFi (set up this, is required for each sensor firmware and is no longer mentioned in the further description). In addition, a new thread will be started, which reads the temperature and humidity data periodically every 30 seconds. 
 
 In the main thread it is checked if new data is available. If it is, the data will be published over MQTT, if not, the main thread will sleep for two seconds.
 
-## payload
+## Payload
+**temperature:**<br>
+{"deviceid": "M5stickxxx", "timestamp": "2021-09-01T09:00:22.0000z", "SI": C", "value": 23.4}<br>
+**humidity:**<br>
+{"deviceid": "M5stickxxx", "timestamp": "2021-09-01T09:00:22.0000z", "SI": %", "value": 31.4}<br>
 
-## vibration sensor
+## Vibration sensor
 ## Libraries
 * [M5StickC.h](https://platformio.org/lib/show/6246/M5StickC) for the hardware dependencies. 
 * [Wire.h](https://www.arduino.cc/en/reference/wire) for the I2C communication. 
@@ -63,10 +67,11 @@ In the main thread it is checked if new data is available. If it is, the data wi
 ## Flowchart vibration sensor
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/vibration_sensor/vibration_sensor.png)
 ## Firmware vibration sensor
-As shown in the flowchart 
+As shown in the flowchart the first after the default set up is the configuration to read the vibrations. If vibrations are detected, the sensor values will be published over MQTT. If not, the program will sleep for two seconds.
 
 ## payload
-
+**vibrations:**<br>
+{"deviceid": "M5stickxxx", "timestamp": "2021-09-01T09:00:22.0000z", "SI": m/s^2", "value": 80}<br>
 
 ## Window-Contact
 
