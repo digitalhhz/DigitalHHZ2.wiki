@@ -52,6 +52,8 @@ As shown in the flowchart of the ENV-Hat, the firmware starts to set up the comp
 
 In the main thread it is checked if new data is available. If it is, the data will be published over MQTT, if not, the main thread will sleep for two seconds.
 
+## payload
+
 ## vibration sensor
 ## Libraries
 * [M5StickC.h](https://platformio.org/lib/show/6246/M5StickC) for the hardware dependencies. 
@@ -61,7 +63,11 @@ In the main thread it is checked if new data is available. If it is, the data wi
 ## Flowchart vibration sensor
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/vibration_sensor/vibration_sensor.png)
 ## Firmware vibration sensor
-*********************************************
+As shown in the flowchart 
+
+## payload
+
+
 ## Window-Contact
 
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/windowContact/Window_Contact.png)
