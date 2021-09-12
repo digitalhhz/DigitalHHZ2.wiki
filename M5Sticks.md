@@ -39,20 +39,20 @@ Implements some basic function to print information on the display.
 * [M5StickC.h](https://platformio.org/lib/show/6246/M5StickC) for the hardware dependencies. 
 ## ENV-HAT
 
-## Libraries
+### Libraries
 * [M5StickC.h](https://platformio.org/lib/show/6246/M5StickC) for the hardware dependencies. 
 * [Wire.h](https://www.arduino.cc/en/reference/wire) for the I2C communication. 
 * [DHT12.h](https://platformio.org/lib/show/5554/DHT12) for temperature and humidity sensor DHT12.
 
-## Flowchart
+### Flowchart
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/ENV_HAT/ENV_HAT.png)
 
-## Firmware
+### Firmware
 As shown in the flowchart of the ENV-Hat, the firmware starts to set up the components like the display, GPIOs and the WiFi (set up this, is required for each sensor firmware and is no longer mentioned in the further description). In addition, a new thread will be started, which reads the temperature and humidity data periodically every 30 seconds. 
 
 In the main thread it is checked if new data is available. If it is, the data will be published over MQTT, if not, the main thread will sleep for two seconds.
 
-## Payload
+### Payload
 **temperature:**<br>
 **data type: float**<br>
 {"deviceid": "M5stickxxx", "timestamp": "2021-09-01T09:00:22.0000z", "SI": C", "value": 23.4}<br>
@@ -61,50 +61,50 @@ In the main thread it is checked if new data is available. If it is, the data wi
 {"deviceid": "M5stickxxx", "timestamp": "2021-09-01T09:00:22.0000z", "SI": %", "value": 31.4}<br>
 
 ## Vibration sensor
-## Libraries
+### Libraries
 * [M5StickC.h](https://platformio.org/lib/show/6246/M5StickC) for the hardware dependencies. 
 * [Wire.h](https://www.arduino.cc/en/reference/wire) for the I2C communication. 
 * vibrationSensor.h to setup the GPIO and read the vibration value.
 
-## Flowchart
+### Flowchart
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/vibration_sensor/vibration_sensor.png)
 
-## Firmware
+### Firmware
 As shown in the flowchart the first after the default set up is the configuration to read the vibrations. If vibrations are detected, the sensor values will be published over MQTT. If not, the program will sleep for two seconds.
 
-## Payload
+### Payload
 **vibrations:**<br>
 **data type: int**<br>
 {"deviceid": "M5stickxxx", "timestamp": "2021-09-01T09:00:22.0000z", "SI": m/s^2", "value": 80}<br>
 
 ## Window-Contact
 
-## Libraries
+### Libraries
 * [M5StickC.h](https://platformio.org/lib/show/6246/M5StickC) for the hardware dependencies. 
 * WindowContact.h for interrupt button logic.
 
-## Flowchart
+### Flowchart
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/windowContact/Window_Contact.png)
 
-## Firmware
+### Firmware
 
 To detect the change of state of the window contact via interrupt, one to define a ISR (Interrupt Service Routine). This happens by calling the function attachInterrupt of the windowContact library, as you can see in the flowchart. If the state of the window contact change, the new state will be published over MQTT.
 
-## Payload
+### Payload
 **contact:**<br>
 **data type: bool**<br>
 {"deviceid": "M5stickxxx", "timestamp": "2021-09-01T09:00:22.0000z", "SI": bool", "value": 0}<br>
 
 ## Gesture-Sensor
-## Libraries
+### Libraries
 * [M5StickC.h](https://platformio.org/lib/show/6246/M5StickC) for the hardware dependencies. 
 * [Wire.h](https://www.arduino.cc/en/reference/wire) for the I2C communication. 
 * zx_gesture.h to initialize and read the zx-gesture sensor.
 
-## Flowchart
+### Flowchart
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/gestureSensor/gesture_sensor.png)
 
-## Firmware
+### Firmware
 As shown in the flowchart the gesture sensor has to be initialized to define the pins to read the data over I2C. The program checks every 200 ms if some gesture are detected after the initialization. In the current configuration are three gestures defined: 
 1. LEFT_SWIPE
 2. RIGHT_SWIPE
@@ -112,7 +112,9 @@ As shown in the flowchart the gesture sensor has to be initialized to define the
 
 If a _LEFT_SWIPE_ or _RIGHT_SWIPE_ is detected, a message will be published over MQTT with the detected gesture. If NO_GESTURE is detected the program will sleep for 200 ms. 
 
-## Payload
+### Payload
 **gesture:**<br>
 **data type: string**<br>
 {"deviceid": "M5stickxxx", "timestamp": "2021-09-01T09:00:22.0000z", "SI": None", "value": "LEFT_SWIPE"}<br>
+
+# IDE
