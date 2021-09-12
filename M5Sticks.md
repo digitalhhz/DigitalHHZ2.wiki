@@ -111,3 +111,8 @@ As shown in the flowchart the gesture sensor has to be initialized to define the
 3. NO_GESTURE
 
 If a _LEFT_SWIPE_ or _RIGHT_SWIPE_ is detected, a message will be published over MQTT with the detected gesture. If NO_GESTURE is detected the program will sleep for 200 ms. 
+
+## Payload
+**gesture:**<br>
+**data type: string**<br>
+{"deviceid": "M5stickxxx", "timestamp": "2021-09-01T09:00:22.0000z", "SI": None", "value": "LEFT_SWIPE"}<br>
