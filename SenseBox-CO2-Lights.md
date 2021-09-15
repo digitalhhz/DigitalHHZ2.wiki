@@ -46,6 +46,7 @@ MQTT defines
 MQTT topic defines
 * `#define LOC_MACRO  "your_room_no"`
 * `#define LOC_MICRO  "your_location"`
+* `#define DEVICE_ID  "your_device_id"`
 
 ### ezTime
 In the ezTime library header file the `EZTIME_CACHE_EEPROM` macro must be undefined. To do so 
