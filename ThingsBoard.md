@@ -53,6 +53,7 @@ https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Screenshot%20
 
 - after that you can go back to the DigitalHHZ Dashboard and see youre device marked green
 - congrats you made it!
+
 ![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Screenshot%202021-10-01%20101409%20(1).png)
 
 ## update Device
