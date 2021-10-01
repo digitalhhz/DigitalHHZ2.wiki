@@ -23,14 +23,18 @@ ThingsBoard it the goto place when you want to get an overview over the infrastr
 To create a new Device in ThingsBoard open http://nodered.digitalhhz.smartlab.local:8080 and login
 - open Devices and click "Add Device"
 - give the new device a name, a device type and if you like a optional description
-![](WikiPictures/Screenshot 2021-10-01 100105 (2).png)
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Screenshot%202021-10-01%20100105%20(2).png)
+
 - click the newly created device and open the relations tab to assign the device to the room it will later get installed in
-WikiPictures/Screenshot 2021-10-01 100312 (2).png
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Screenshot%202021-10-01%20100312%20(2).png)
+
 - If you go to the DigitalHHZ Dashboard you will see your newly created device
-WikiPictures/Screenshot 2021-10-01 100415 (1).png
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Screenshot%202021-10-01%20100415%20(1).png)
+
 - The device will appear red, because it doesnt send any MQTT Messages to ThingsBoard
 - To fix this open the device details and copy the Access Token
-WikiPictures/Screenshot 2021-10-01 100525 (1).png
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Screenshot%202021-10-01%20100525%20(1).png)
+
 - write a programm on your device that will send MQTT messages to ThingsBoard after a defined amount of time (recommended: 30 seconds)
 - publish the messages to:   mqtt://nodered.digitalhhz.smartlab.local:1883
   under the topic            v1/devices/me/telemetry
@@ -39,17 +43,17 @@ WikiPictures/Screenshot 2021-10-01 100525 (1).png
 - the message can also contain more information, like owner or access information, the only limit is your creativity
 
 - you can verify that everythings is working by opening the device details and click on the Latest Telemetry Tab, it should look somethings like this:
-WikiPictures/Screenshot 2021-10-01 101247 (1).png
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Screenshot%202021-10-01%20101247%20(1).png)
 
 - now you only have to set the inactivityAlarmTime
 - the device will get marked as offline if it doesnt receive messages for that amount of time
 - to set it open Device Attributes and select Server Attributes
 - here you can change the inactivityAlarmTime (in milliseconds), we recommend to set it to twice the time interval that your device sends messages (like 60000 for 1minute)
-WikiPictures/Screenshot 2021-10-01 101310 (1).png
+https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Screenshot%202021-10-01%20101310%20(1).png
 
 - after that you can go back to the DigitalHHZ Dashboard and see youre device marked green
 - congrats you made it!
-WikiPictures/Screenshot 2021-10-01 101409 (1).png
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Screenshot%202021-10-01%20101409%20(1).png)
 
 ## update Device
 ## delete Device
