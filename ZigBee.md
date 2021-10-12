@@ -11,10 +11,23 @@ ZigBee is a specification for wireless networks with low data volume and low pow
 Technical Specifications can be found under: https://zigbeealliance.org/solution/zigbee/
 
 # Connect Device
+The following 3 steps are necessary to properly connect a new ZigBee Device to the sensor Network:
+
 ## Enable Pairing Mode
-## Set DeviceName
-## Set Topic
+Open http://10.0.103.109:8080/#/ in your browser and press the "Permit join" in the top bar, now the gateway is ready to accept new ZigBee connections.
+So start your ZigBee device and make a factory reset if it was alreaady used in another ZigBee network.
+
+## Set DeviceName and Topic
+After your device has been successfully connected to the gateway, it is displayed in the device list.
+Here, press the "Edit" button to set the topic under which the device gateway is to publish the device data and to set the name of the device.
+It should look something like this:
+![enter image description here](https://github.com/digitalhhz/DigitalHHZ2/blob/feb5bb7ff635bf261cb3f808c4df5ba9cccfd9cf/WikiPictures/Screenshot%202021-10-12%20190514.jpg)
+
 ## Check on the Broker if Messages get received under the correct topic
+The last step is to check whether the device data is sent to the MQTT broker.
+To do this, use a tool like MQTT Explorer to connect to the DigitalHHZ Broker.
+Search for the topic you defined ealier and check if the data has been published, it will look like this:
+ ![enter image description here](https://github.com/digitalhhz/DigitalHHZ2/blob/2b37142acc3fc2701e26009b0403bf4cd07baa94/WikiPictures/Screenshot%202021-10-12%20190931.jpg)
 
 # ZigBee2MQTT
 ![Alt text](https://github.com/Koenkk/zigbee2mqtt/raw/master/images/architecture.png)
