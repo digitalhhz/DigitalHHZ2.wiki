@@ -1,3 +1,4 @@
+
 # What is ThingsBoard?
 ThingsBoard is an open-source IoT platform that enables rapid development, management, and scaling of IoT projects. Our goal is to provide the out-of-the-box IoT cloud or on-premises solution that will enable server-side infrastructure for your IoT applications.
 
@@ -56,15 +57,18 @@ https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Screenshot%20
 
 ![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Screenshot%202021-10-01%20101409%20(1).png)
 
-## update Device
-## delete Device
-
 # Appliance Management
 ## create Appliance
-## update Appliance
-## delete Appliance
+To create a new appliance in ThingsBoard, go to Assets and click on the Add button.
+A pop-up appears where you can give your appliance a name and select Appliance as the asset type.
+
+After you have clicked on the Add button, your appliance appears in the asset list. Select it and click on the orange Edit button to write a short description of the appliance.
+This description is used to document what the appliance does and why it is useful.
+
+You can then open the Relationships tab, here you can select the "From" direction and add devices that are included in the appliance, these devices will then appear in the DigitalHHZ Dashboard und your newly created appliance.
 
 # Room / Asset Management
 ## create Room / Asset
-## update Room / Asset
-## delete Room / Asset
+Rooms are created the same way as Appliances, only difference is the Asset Type which must be set to Room.
+
+A Description for a Room is optional, but you have to add a Relation in "To" Direction, which indicates in which building the room is located.
