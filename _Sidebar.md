@@ -1,13 +1,13 @@
 # DHHZ
 ## Sensors and Infrastructure
-### [KILab](https://github.com/digitalhhz/DigitalHHZ2/wiki/KI-Lab)
-### [Database](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database)
-### [MQTT Broker](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker)
-### [ZigBee](https://github.com/digitalhhz/DigitalHHZ2/wiki/ZigBee)
-### [ThingsBoard](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard)
-### [M5Sticks](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks)
-### [SenseBox CO2 Lights](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights)
-### [DockerPi Sensor Hub Development Board SKU: EP 0106](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU:-EP-0106)
+* ### [KILab](https://github.com/digitalhhz/DigitalHHZ2/wiki/KI-Lab)
+* ### [Database](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database)
+* ### [MQTT Broker](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker)
+* ### [ZigBee](https://github.com/digitalhhz/DigitalHHZ2/wiki/ZigBee)
+* ### [ThingsBoard](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard)
+* ### [M5Sticks](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks)
+* ### [SenseBox CO2 Lights](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights)
+* ### [DockerPi Sensor Hub Development Board SKU: EP 0106](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU:-EP-0106)
 ## MLPipeline
 ### Data Store
 ### Orchestrator
