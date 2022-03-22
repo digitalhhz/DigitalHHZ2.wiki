@@ -11,7 +11,7 @@
 ## MLPipeline
 * ### Data Store
 * ### Orchestrator
-* ### Feature Engineering and Model Development
+* ### [Feature Engineering and Model Development](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development)
 * ### Experiment Repository
 * ### Documentation
 * ### Versioning
