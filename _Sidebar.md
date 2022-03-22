@@ -12,7 +12,7 @@
 * ### Data Store
 * ### Orchestrator
 * ### [Feature Engineering and Model Development](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development)
-* ### Experiment Repository
+* ### [Experiment Repository](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository)
 * ### Documentation
 * ### Versioning
 * ### Monitoring & Explainability
