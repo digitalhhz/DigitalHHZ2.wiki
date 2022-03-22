@@ -1,6 +1,13 @@
 # DHHZ
 ## Sensors and Infrastructure
-### M5-Sticks
+### KILab
+### Database
+### MQTT Broker
+### ZigBee
+### ThingsBoard
+### M5Sticks
+### SenseBox CO2 lights
+### DockerPi Sensor Hub Development Board SKU: EP-0106
 ## MLPipeline
 ### Data Store
 ### Orchestrator
