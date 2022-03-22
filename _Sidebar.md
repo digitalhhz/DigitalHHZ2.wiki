@@ -1,8 +1,8 @@
 # DHHZ
 ## Sensors and Infrastructure
 ### [KILab](https://github.com/digitalhhz/DigitalHHZ2/wiki/KI-Lab)
-### Database
-### MQTT Broker
+### [Database](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database)
+### [MQTT Broker](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker)
 ### ZigBee
 ### ThingsBoard
 ### M5Sticks
