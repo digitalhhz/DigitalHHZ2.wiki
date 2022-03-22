@@ -9,10 +9,10 @@
 * ### [SenseBox CO2 Lights](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights)
 * ### [DockerPi Sensor Hub Development Board SKU: EP 0106](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU:-EP-0106)
 ## MLPipeline
-### Data Store
-### Orchestrator
-### Feature Engineering and Model Development
-### Experiment Repository
-### Documentation
-### Versioning
-### Monitoring & Explainability
+* ### Data Store
+* ### Orchestrator
+* ### Feature Engineering and Model Development
+* ### Experiment Repository
+* ### Documentation
+* ### Versioning
+* ### Monitoring & Explainability
