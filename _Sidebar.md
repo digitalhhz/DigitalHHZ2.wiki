@@ -1,6 +1,6 @@
 # DHHZ
 ## Sensors and Infrastructure
-### KILab
+### [KILab](https://github.com/digitalhhz/DigitalHHZ2/wiki/KI-Lab)
 ### Database
 ### MQTT Broker
 ### ZigBee
