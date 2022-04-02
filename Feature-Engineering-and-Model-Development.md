@@ -16,4 +16,25 @@ To automate this process we use [**_mljar_**](https://github.com/mljar/mljar-sup
 | <b>Fig.2 - mljar pipeline</b>|
 
 ## Model Development
-The model development is performed in the Experimentation Pipeline shown in Figure 1. Here the new generated features are used to train an AI model. After ingestion of the preprocessed data, the data are validated and divided in test and train data. Then the AI model is build, trained and the results evaluated. All these process steps are implemented by **_mljar_**. After successful completion of the [mljar pipeline](https://github.com/mljar/mljar-supervised), a trained and evaluated AI model is available. The results are described in documents and graphics and stored together with the model in a minio bucket (Data Store).
+The model development is performed in the Experimentation Pipeline shown in Figure 1. Here the new generated features are used to train an AI model. After ingestion of the preprocessed data, the data are validated and divided in test and train data. Then the AI model is build, trained and the results evaluated. All these process steps are implemented by **_mljar_**. After successful completion of the [mljar pipeline](https://github.com/mljar/mljar-supervised), a trained and evaluated AI model is available. The results are described in documents and graphics and stored together with the model in a [minio](https://min.io/) bucket (Data Store).
+
+## Implementation
+For the implementing of the Feature Engineering and Experimental Pipeline we created a Docker container based on the [python:3.8](https://hub.docker.com/_/python) image from Docker Hub. This container was extended with an ssh server, through which the orchestrator ([Apache Airflow](https://airflow.apache.org/)) controls the Python script to use **_mljar_** and the storage connection to [minio](https://min.io/). In the following you can see the Dockerfile.
+
+`FROM python:3.8` <br />
+`RUN apt-get update && \` <br />
+&emsp; `apt-get install -y --allow-unauthenticated openssh-server g++ && \` <br />
+&emsp; 	`mkdir /var/run/sshd && \` <br />
+&emsp;	`echo 'root:*mypassword*' | chpasswd && \` <br />
+&emsp;	`sed -i -E 's/#\s*PermitRootLogin.*/PermitRootLogin yes/' /etc/ssh/sshd_config && \`<br />
+&emsp;	`sed 's@session\s*required\s*pam_loginuid.so@session optional pam_loginuid.so@g' -i /etc/pam.d/sshd && \` <br />
+&emsp; 	`apt-get clean` <br />
+`RUN apt-get install curl` <br />
+`COPY requirements.txt requirements.txt` <br />
+`COPY .env /opt/.env` <br />
+`COPY KI_Lab_training.py /opt/KI_Lab_training.py` <br />
+`COPY KI_Lab_production.py /opt/KI_Lab_production.py` <br />
+`RUN pip3 install -r requirements.txt` <br />
+`WORKDIR /opt` <br />
+`EXPOSE 22` <br />
+`CMD ["/usr/sbin/sshd", "-D"]` <br />
