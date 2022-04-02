@@ -50,3 +50,6 @@ And with the prepared data we train the model:
 
 ![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/train_model.png)
 
+After the training we save the model and the documentation on the Data Store:
+
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/save_model.png)
