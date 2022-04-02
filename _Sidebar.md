@@ -8,6 +8,9 @@
 * ### [M5Sticks](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks)
 * ### [SenseBox CO2 Lights](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights)
 * ### [DockerPi Sensor Hub Development Board SKU: EP 0106](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU:-EP-0106)
+
+***
+
 ## [MLPipeline](https://github.com/digitalhhz/DigitalHHZ2/wiki/MLPipeline)
 * ### Data Store
 * ### Orchestrator
