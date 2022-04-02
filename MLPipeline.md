@@ -1,1 +1,1 @@
-![ML Pipeline](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/ML-Pipeline.png)
+![ML Pipeline](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/ML_Pipeline.jpg)
