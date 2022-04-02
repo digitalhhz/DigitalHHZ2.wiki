@@ -38,3 +38,15 @@ For the implementing of the Feature Engineering and Experimental Pipeline we cre
 `WORKDIR /opt` <br />
 `EXPOSE 22` <br />
 `CMD ["/usr/sbin/sshd", "-D"]` <br />
+
+In the Python script, we first load the data from the data store with the following code snippet:
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/load_data.png)
+
+After that, they are split using the scikit-learn function [train_test_split](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html):
+
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/split_data.png)
+
+And with the prepared data we train the model:
+
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/train_model.png)
+
