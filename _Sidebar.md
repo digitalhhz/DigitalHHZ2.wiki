@@ -14,5 +14,6 @@
 * ### [Feature Engineering and Model Development](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development)
 * ### [Experiment Repository](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository)
 * ### Documentation
+* ### Model Registry
 * ### Versioning
 * ### Monitoring & Explainability
