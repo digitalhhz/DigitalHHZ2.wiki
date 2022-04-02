@@ -1,4 +1,9 @@
 # DHHZ
+
+***
+
+***
+
 ## Sensors and Infrastructure
 * ### [KILab](https://github.com/digitalhhz/DigitalHHZ2/wiki/KI-Lab)
 * ### [Database](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database)
@@ -22,3 +27,5 @@
 * ### Model Registry
 * ### Versioning
 * ### Monitoring & Explainability
+
+***
