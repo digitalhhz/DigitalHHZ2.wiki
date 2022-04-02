@@ -1,10 +1,7 @@
 # DHHZ
 
 ***
-
-***
-
-## Sensors and Infrastructure
+## [Sensors and Infrastructure](https://github.com/digitalhhz/DigitalHHZ2/blob/master/Architekturbild.png)
 * ### [KILab](https://github.com/digitalhhz/DigitalHHZ2/wiki/KI-Lab)
 * ### [Database](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database)
 * ### [MQTT Broker](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker)
