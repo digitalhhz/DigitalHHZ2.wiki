@@ -60,45 +60,7 @@ Give every user write access to its bucket and read access to every other bucket
 
 ### Test S3 interface
 * load the following python script on a host that has network access to the MinIO Container:
-
-`from minio import Minio
-from minio.error import S3Error
-
-
-def main():
-    # Create a client with the MinIO server playground, its access key
-    # and secret key.
-    client = Minio(
-        "$host-ip$:9000",
-        access_key="$minio-user$",
-        secret_key="$minio-user-password$",
-        secure=False
-    )
-
-    # Make 'file_uploader' bucket if not exist.
-    found = client.bucket_exists("fileuploader")
-    if not found:
-        client.make_bucket("fileuploader")
-    else:
-        print("Bucket 'fileuploader' already exists")
-
-    # Upload 'file_uploader.py' as object name
-    # 'file_uploader.py' to bucket 'file_uploader'.
-    client.fput_object(
-        "fileuploader", "file_uploader.py", "./file_uploader.py",
-    )
-    print(
-        "'file_uploader.py' is successfully uploaded as "
-        "object 'file_uploader.py' to bucket 'fileuploader'."
-    )
-
-
-if _name_ == "_main_":
-    try:
-        main()
-    except S3Error as exc:
-        print("error occurred.", exc)`
-
+[fileUploader.py](https://github.com/digitalhhz/DigitalHHZ2/blob/dfbce51baa6ff9e1e6c12a008d750a401e798b59/testing-srcipts/file_uploader.py)
 * replace host-ip, MinIO-user and MinIO-user-password with your information
 * create an file with the name 'file_uploader.py' 
 * run the script
