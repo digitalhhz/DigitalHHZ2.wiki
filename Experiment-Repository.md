@@ -18,4 +18,4 @@ In this section we implement the area red marked in Figure 3. CODE EINFÜGEN UND
 
 ![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/kilab_dag_mlflow.jpg)
 |:--:|
-| <b>Fig.2 - mlflow</b>|
+| <b>Fig.3 - mlflow</b>|
