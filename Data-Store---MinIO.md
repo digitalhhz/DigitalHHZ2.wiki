@@ -21,6 +21,9 @@ This architecture makes it easier to understand who created an artifacts and bec
 * LogIn to Portainer
 * navigate to the App Templates Page
 * select MinIO
+
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/28ea124ddb1e0ecc3ffde2a7b9bef1e2471367ea/WikiPictures/installMinIO.png)
+
 * give the container a name as well a a root user and root user password (they are later used to access the console)
 * press 'Deploy the Container'
 * wait for the deployment to finish 
