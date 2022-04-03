@@ -19,7 +19,13 @@ To automate this process we use [**_mljar_**](https://github.com/mljar/mljar-sup
 The model development is performed in the Experimentation Pipeline shown in Figure 1. Here the new generated features are used to train an AI model. After ingestion of the preprocessed data, the data are validated and divided in test and train data. Then the AI model is build, trained and the results evaluated. All these process steps are implemented by **_mljar_**. After successful completion of the [mljar pipeline](https://github.com/mljar/mljar-supervised), a trained and evaluated AI model is available. The results are described in documents and graphics and stored together with the model in a [minio](https://min.io/) bucket (Data Store).
 
 ## Implementation
-For the implementing of the Feature Engineering and Experimental Pipeline we created a Docker container based on the [python:3.8](https://hub.docker.com/_/python) image from Docker Hub. This container was extended with an ssh server, through which the orchestrator ([Apache Airflow](https://airflow.apache.org/)) controls the Python script to use **_mljar_** and the storage connection to [minio](https://min.io/). In the following you can see the Dockerfile.
+For the implementing of the Feature Engineering and Experimental Pipeline we created a Docker container based on the [python:3.8](https://hub.docker.com/_/python) image from Docker Hub. This container was extended with an ssh server, through which the orchestrator ([Apache Airflow](https://airflow.apache.org/)) controls the Python script to use **_mljar_** and the storage connection to [minio](https://min.io/). The following section implements the area marked in red in Figure 3
+
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/kilab_dag_autoML.jpg)
+|:--:|
+| <b>Fig.3 - autoML training container</b>|
+
+In the following you can see the Dockerfile.
 
 `FROM python:3.8` <br />
 `RUN apt-get update && \` <br />
