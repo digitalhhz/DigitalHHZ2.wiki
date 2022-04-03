@@ -63,7 +63,6 @@ Give every user write access to its bucket and read access to every other bucket
 [fileUploader.py](https://github.com/digitalhhz/DigitalHHZ2/blob/dfbce51baa6ff9e1e6c12a008d750a401e798b59/testing-srcipts/file_uploader.py)
 * replace host-ip, MinIO-user and MinIO-user-password with your information
 * create an file with the name 'file_uploader.py' 
-* run the script
 * check the terminal for 'file_uploader.py' is successfully uploaded as object 'file_uploader.py' to bucket 'fileuploader'.
 * double check if the file exists using the console
 > the test is successful when there are no errors on the terminal and the file can be downloaded using the console 
