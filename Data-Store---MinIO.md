@@ -46,6 +46,7 @@ To implement the user structure create users for the services:
 * mlflow
 * dvc
 * evidently
+
 save the credentials of every user, they are later used to in the scripts of every service.
 Give every user write access to its bucket and read access to every other bucket.
 
@@ -56,6 +57,7 @@ Give every user write access to its bucket and read access to every other bucket
 * create new bucket
 * upload file to bucket
 * download file from bucket
+
 > Test is successful when the file size and name of the uploaded file is the same as the downloaded file
 
 ### Test S3 interface
@@ -65,4 +67,5 @@ Give every user write access to its bucket and read access to every other bucket
 * create an file with the name 'file_uploader.py' 
 * check the terminal for 'file_uploader.py' is successfully uploaded as object 'file_uploader.py' to bucket 'fileuploader'.
 * double check if the file exists using the console
+
 > the test is successful when there are no errors on the terminal and the file can be downloaded using the console 
