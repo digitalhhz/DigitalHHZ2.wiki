@@ -11,3 +11,11 @@ For the tracking of the results of the experiments we use [mlflow](https://mlflo
 ![mlflow interface](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/mlflow.png)
 |:--:|
 | <b>Fig.2 - mlflow interface</b>|
+
+## The Implementation
+
+In this section we implement the area red marked in Figure 3. CODE EINFÜGEN UND SO ZEUG!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/kilab_dag_mlflow.jpg)
+|:--:|
+| <b>Fig.2 - mlflow</b>|
