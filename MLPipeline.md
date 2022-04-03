@@ -14,4 +14,4 @@ The second DAG is the productive DAG, which is tasked with pulling a given model
 
 ![DAG](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/kilab_dag.jpeg)
 |:--:|
-| <b>Fig.1 - MLPipeline</b>|
+| <b>Fig.2 - The Implementation</b>|
