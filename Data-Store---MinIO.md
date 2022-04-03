@@ -30,7 +30,78 @@ This architecture makes it easier to understand who created an artifacts and bec
 * open a new browser tab and navigate to 'http://$host-ip$:9001/login'
 * insert root user and password
 
-## Implementation
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/8df515d9e960e5358beef1b712fe0bea1ef200a5/WikiPictures/minIOConsole.png)
 
+* if your page looks like this, just without buckets, you successfully finished the installation process :)
+
+## Implementation
+To implement the data structure create the buckets:
+* database
+* mlflowartifact
+* dvcstore
+* evidently
+
+To implement the user structure create users for the services:
+* influxdb
+* mlflow
+* dvc
+* evidently
+save the credentials of every user, they are later used to in the scripts of every service.
+Give every user write access to its bucket and read access to every other bucket.
 
 ## Test
+### Test MinIO Console
+* open a new browser tab and navigate to 'http://$host-ip$:9001/login'
+* login with root credentials
+* create new bucket
+* upload file to bucket
+* download file from bucket
+> Test is successful when the file size and name of the uploaded file is the same as the downloaded file
+
+### Test S3 interface
+* load the following python script on a host that has network access to the MinIO Container:
+
+`from minio import Minio
+from minio.error import S3Error
+
+
+def main():
+    # Create a client with the MinIO server playground, its access key
+    # and secret key.
+    client = Minio(
+        "$host-ip$:9000",
+        access_key="$minio-user$",
+        secret_key="$minio-user-password$",
+        secure=False
+    )
+
+    # Make 'file_uploader' bucket if not exist.
+    found = client.bucket_exists("fileuploader")
+    if not found:
+        client.make_bucket("fileuploader")
+    else:
+        print("Bucket 'fileuploader' already exists")
+
+    # Upload 'file_uploader.py' as object name
+    # 'file_uploader.py' to bucket 'file_uploader'.
+    client.fput_object(
+        "fileuploader", "file_uploader.py", "./file_uploader.py",
+    )
+    print(
+        "'file_uploader.py' is successfully uploaded as "
+        "object 'file_uploader.py' to bucket 'fileuploader'."
+    )
+
+
+if _name_ == "_main_":
+    try:
+        main()
+    except S3Error as exc:
+        print("error occurred.", exc)`
+
+* replace host-ip, MinIO-user and MinIO-user-password with your information
+* create an file with the name 'file_uploader.py' 
+* run the script
+* check the terminal for 'file_uploader.py' is successfully uploaded as object 'file_uploader.py' to bucket 'fileuploader'.
+* double check if the file exists using the console
+> the test is successful when there are no errors on the terminal and the file can be downloaded using the console 
