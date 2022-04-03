@@ -15,10 +15,55 @@ And one Production DAG, which loads a specific model and deploy it to a producti
 * Docker Compose installed
 
 ### Installation
-* load 
+* download this Docker Compose file to the host:
+[docker-compose.yaml](https://github.com/digitalhhz/DigitalHHZ2/blob/4e7f832f30844aba4e04808015bbb345ce9c0592/airflow_scripts/docker-compose.yaml)
+* replace ${_AIRFLOW_WWW_USER_PASSWORD} with a secure password
+* execute 'docker-compose up -d' in the same directory with the compose file
+* wait for the docker daemon the build the containers und run the initialization steps (might take few minutes)
+* open http://$host-ip$:8080/home in your browser
+* login to the service with the login credentials you declared
+* if the page looks like this, then you successfully finished the installation:
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/5948501c5732f2f83daeb6910eb0eadca6bd1ca3/WikiPictures/airflowConsole.png)
+
+### Optional
+We use the 'DAGs Code Editor' Plugin from andreax79, which provides a Code Editor and Version Explorer inside the Airflow Web Console.
+It is not required to use is, but makes the DAG handling more efficient.
+To install the Plugin docker exec in the container and execute the following commands:
+*  pip install airflow-code-editor
+*  pip install black
+
+Then restart the Airflow Web Server.
+If you reload the Airflow Web Console you can navigate to Admin --> DAGs Code Editor.
+Here you can create new DAGs as well as edit existing ones, it should look like this:
+
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/e46dfb5ff8d86a7c7d53d800f630477f63bcb354/WikiPictures/DAGsCodeEditore.png)
 
 
 ## Implementation
+To implement the Training and Production DAG load these two python scripts into the airflow_webserver container into the airflow folder.
+[ProdDAG.py](https://github.com/digitalhhz/DigitalHHZ2/blob/e46dfb5ff8d86a7c7d53d800f630477f63bcb354/airflow_scripts/ProdDAG.py)
 
+[TrainingDAG.py](https://github.com/digitalhhz/DigitalHHZ2/blob/38d3fa03ac7dc098bb63dfb8f1d6f8fee4f66940/airflow_scripts/TrainingDAG.py)
+
+Then execute them with:
+`python3 TrainingDAG.py`
+`python3 ProdDAG.py`
+
+This execution only needs to be done, when creating a new DAG, if you want to change one you can simply edit the python file and save it.
+After the next reload of the Web Console you will see the changes.
+
+When you open the ProdDAG you can inspect different Tabs, four of the are the most important and should look after a few runs like this:
+
+* Tree Tab contains the latest runs of the tasks and displays the status of every Task, by clicking on the Task you can inspect the Logs of the task and add more information, this comes in handy for debugging purposes
+
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/79cee7afd410722981f1713a7e4258abd8bdbbee/WikiPictures/AirflowTree.png)
+
+* Graph Tab visualizes the dependencies between the tasks and displays the status of the latest runs
+
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/79cee7afd410722981f1713a7e4258abd8bdbbee/WikiPictures/AirflowGraph.png)
+
+* Task Duration displays the time it took for every task to finish over the last runs
+
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/79cee7afd410722981f1713a7e4258abd8bdbbee/WikiPictures/AirflowTime.png)
 
 ## Test
