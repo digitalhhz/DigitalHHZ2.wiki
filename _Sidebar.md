@@ -14,8 +14,9 @@
 ***
 
 ## [MLPipeline](https://github.com/digitalhhz/DigitalHHZ2/wiki/MLPipeline)
-* ### Data Store
-* ### Orchestrator
+* ### Motivation
+* ### Data Store - MinIO
+* ### Orchestrator - Airflow
 * ### [Feature Engineering and Model Development](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development)
 &emsp; &emsp; - [Feature Engineering](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#feature-engineering)<br />
 &emsp; &emsp; - [Model Development](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#model-development) <br />
