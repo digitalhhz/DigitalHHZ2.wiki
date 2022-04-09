@@ -69,13 +69,13 @@ A Python application was developed to use the trained AI model. For model infere
 This is implemented by the following code snipped:
 ![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/API.png)
 
-
-
 ### Testing the model
 
-You can test the modelby using cURL with the following command:
+You can test the current model by using cURL with the following command:
 
 `curl -X POST -H "Content-type: application/json" -d "{\"illuminance\": 1740, \"time\": 1646929817047649523,\"temperature\": 17.40}" "http://127.0.0.1:5000/prediction"`
+
+This model predicted the occupancy in the room by the using the features illuminance, the temperature and the time. 
 
 
 
