@@ -12,7 +12,7 @@ For the tracking of the results of the experiments we use [mlflow](https://mlflo
 |:--:|
 | <b>Fig.2 - mlflow interface</b>|
 
-## The Implementation
+## Implementation
 
 In this section we implement the area red marked in Figure 3. 
 
