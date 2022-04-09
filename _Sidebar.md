@@ -16,10 +16,10 @@
 &emsp; &emsp; - [ZigBee2MQTT](https://github.com/digitalhhz/DigitalHHZ2/wiki/ZigBee#zigbee2mqtt)
 * ### [ThingsBoard](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard)
 &emsp; &emsp; - [What is ThingsBoard?](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#what-is-thingsboard?)<br />
-&emsp; &emsp; - [How do we use ThingsBoard?](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#how-do-we-use-thingsboard?) <br />
+&emsp; &emsp; - [How do we use ThingsBoard?](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#how-do-we-use-thingsboard) <br />
 &emsp; &emsp; - [Device Management](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#device-management) <br />
 &emsp; &emsp; - [Appliance Management](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#appliance-management) <br />
-&emsp; &emsp; - [Room / Asset Management](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#room-/-asset-management)
+&emsp; &emsp; - [Room / Asset Management](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#room--asset-management)
 * ### [M5Sticks](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks)
 * ### [SenseBox CO2 Lights](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights)
 * ### [DockerPi Sensor Hub Development Board SKU: EP 0106](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU:-EP-0106)
