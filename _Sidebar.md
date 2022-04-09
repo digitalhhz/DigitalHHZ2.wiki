@@ -6,7 +6,8 @@
 * ### [Database](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database)
 &emsp; &emsp; - [InfluxDB](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#influxdb)<br />
 &emsp; &emsp; - [Technical Overview](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#technical-overview) <br />
-&emsp; &emsp; - [Explore Databse](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#explore-database)
+&emsp; &emsp; - [Explore Databse](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#explore-database) <br />
+&emsp; &emsp; - [Write Queries](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#write-queries)
 * ### [MQTT Broker](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker)
 * ### [ZigBee](https://github.com/digitalhhz/DigitalHHZ2/wiki/ZigBee)
 * ### [ThingsBoard](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard)
