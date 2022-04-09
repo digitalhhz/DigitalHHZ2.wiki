@@ -22,9 +22,8 @@
 &emsp; &emsp; - [Model Development](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#model-development) <br />
 &emsp; &emsp; - [Implementation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#implementation)
 * ### [Experiment Repository](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository)
-* ### Documentation
-* ### Model Registry
-* ### Versioning
+* ### [Documentation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards)
+* ### [Versioning - DVC and git](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git)
 * ### Monitoring & Explainability
 
 ***
