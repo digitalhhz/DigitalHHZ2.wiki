@@ -13,5 +13,8 @@ The Model Cards contain the following fields:
 * Considerations
   * Intended Users
   * Use Cases
+![HTML Model Card](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/model-card-html.jpg)
+|:--:|
+| <b>Fig.1 - Model Card (html)</b>|
 ## Getting started
 ## Testing
