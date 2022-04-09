@@ -32,6 +32,9 @@
 &emsp; &emsp; - [Firmware](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#firmware) <br />
 &emsp; &emsp; - [How to use](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#how-to-use) 
 * ### [DockerPi Sensor Hub Development Board SKU: EP 0106](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU:-EP-0106)
+&emsp; &emsp; - [Overview](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU:-EP-0106#overview)<br />
+&emsp; &emsp; - [Features](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU:-EP-0106#features) <br />
+&emsp; &emsp; - [Submodels](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU:-EP-0106#submodels) 
 
 ***
 
