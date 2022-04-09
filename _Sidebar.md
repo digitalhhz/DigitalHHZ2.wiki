@@ -4,9 +4,9 @@
 ## [Sensors and Infrastructure](https://github.com/digitalhhz/DigitalHHZ2/blob/master/Architekturbild.png)
 * ### [KILab](https://github.com/digitalhhz/DigitalHHZ2/wiki/KI-Lab)
 * ### [Database](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database)
-&emsp; &emsp; - [Database](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#influxdb)<br />
-&emsp; &emsp; - [Database](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#technicaloverview) <br />
-&emsp; &emsp; - [Database](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#exploredatabase)
+&emsp; &emsp; - [InfluxDB](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#influxdb)<br />
+&emsp; &emsp; - [Technical Overview](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#technical-overview) <br />
+&emsp; &emsp; - [Explore Databse](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#explore-database)
 * ### [MQTT Broker](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker)
 * ### [ZigBee](https://github.com/digitalhhz/DigitalHHZ2/wiki/ZigBee)
 * ### [ThingsBoard](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard)
