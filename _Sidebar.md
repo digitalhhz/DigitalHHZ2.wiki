@@ -28,6 +28,9 @@
 &emsp; &emsp; - [Window-Contact](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#window-contact) <br />
 &emsp; &emsp; - [Gesture-Sensor](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#gesture-sensor)
 * ### [SenseBox CO2 Lights](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights)
+&emsp; &emsp; - [Overview](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#overview)<br />
+&emsp; &emsp; - [Firmware](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#firmware) <br />
+&emsp; &emsp; - [How to use](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#how-to-use) 
 * ### [DockerPi Sensor Hub Development Board SKU: EP 0106](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU:-EP-0106)
 
 ***
