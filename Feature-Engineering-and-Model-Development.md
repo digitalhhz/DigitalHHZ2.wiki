@@ -60,14 +60,14 @@ After the training we save the model and the documentation on the Data Store:
 
 ![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/save_model.png)
 
-You will find the complete script under the section _code_.
-
 ### Implementation productive DAG
 
 A Python application was developed to use the trained AI model. For model inference, a REST API was developed to send json data to the model and get back a predicted value in json format. Flask was used to implement the REST API. By calling the REST API, the current model is loaded from the Minio bucket, the data sent by the user is set as input data, and the predicted value is returned. 
 
 This is implemented by the following code snipped:
 ![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/API.png)
+
+You will find the complete scripts under the section [code](https://github.com/digitalhhz/DigitalHHZ2/tree/master/autoML_scripts).
 
 ### Testing the model
 
