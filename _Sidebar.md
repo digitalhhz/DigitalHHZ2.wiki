@@ -15,12 +15,18 @@
 &emsp; &emsp; - [Connect Device](https://github.com/digitalhhz/DigitalHHZ2/wiki/ZigBee#connect-device) <br />
 &emsp; &emsp; - [ZigBee2MQTT](https://github.com/digitalhhz/DigitalHHZ2/wiki/ZigBee#zigbee2mqtt)
 * ### [ThingsBoard](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard)
-&emsp; &emsp; - [What is ThingsBoard?](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#what-is-thingsboard?)<br />
+&emsp; &emsp; - [What is ThingsBoard?](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#what-is-thingsboard)<br />
 &emsp; &emsp; - [How do we use ThingsBoard?](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#how-do-we-use-thingsboard) <br />
 &emsp; &emsp; - [Device Management](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#device-management) <br />
 &emsp; &emsp; - [Appliance Management](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#appliance-management) <br />
 &emsp; &emsp; - [Room / Asset Management](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#room--asset-management)
 * ### [M5Sticks](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks)
+&emsp; &emsp; - [Overview](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#overview)<br />
+&emsp; &emsp; - [Firmware](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#firmware) <br />
+&emsp; &emsp; - [ENV-HAT](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#env-hat) <br />
+&emsp; &emsp; - [Vibration sensor](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#vibration-sensor) <br />
+&emsp; &emsp; - [Window-Contact](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#window-contact) <br />
+&emsp; &emsp; - [Gesture-Sensor](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#gesture-sensor)
 * ### [SenseBox CO2 Lights](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights)
 * ### [DockerPi Sensor Hub Development Board SKU: EP 0106](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU:-EP-0106)
 
