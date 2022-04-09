@@ -17,11 +17,11 @@
 * ### Motivation
 * ### [Data Store - MinIO](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO)
 * ### [Orchestrator - Airflow](https://github.com/digitalhhz/DigitalHHZ2/wiki/Orchestrator---Airflow)
-* ### [Feature Engineering and Model Development](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development)
+* ### [Feature Engineering and Model Development - mljar](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development)
 &emsp; &emsp; - [Feature Engineering](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#feature-engineering)<br />
 &emsp; &emsp; - [Model Development](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#model-development) <br />
 &emsp; &emsp; - [Implementation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#implementation)
-* ### [Experiment Repository](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository)
+* ### [Experiment Repository - MLflow](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository)
 * ### [Documentation - Model Cards](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards)
 * ### [Versioning - DVC and git](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git)
 * ### Monitoring & Explainability
