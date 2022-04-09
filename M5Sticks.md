@@ -116,5 +116,3 @@ If a _LEFT_SWIPE_ or _RIGHT_SWIPE_ is detected, a message will be published over
 **gesture:**<br>
 **data type: string**<br>
 {"deviceid": "M5stickxxx", "timestamp": "2021-09-01T09:00:22.0000z", "SI": None", "value": "LEFT_SWIPE"}<br>
-
-# IDE
