@@ -45,8 +45,12 @@
 * ### [Feature Engineering and Model Development - mljar](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development)
 &emsp; &emsp; - [Feature Engineering](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#feature-engineering)<br />
 &emsp; &emsp; - [Model Development](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#model-development) <br />
-&emsp; &emsp; - [Implementation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#implementation)
+&emsp; &emsp; - [Implementation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#implementation) <br />
+&emsp; &emsp; - [Test](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#test)
 * ### [Experiment Repository - MLflow](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository)
+&emsp; &emsp; - [Experiment Repository - MLflow](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#experiment-repository)<br />
+&emsp; &emsp; - [The Implementation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository)#implementation) <br />
+&emsp; &emsp; - [Test](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#test)
 * ### [Documentation - Model Cards](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards)
 * ### [Versioning - DVC and git](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git)
 * ### Monitoring & Explainability
