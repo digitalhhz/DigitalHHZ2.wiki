@@ -69,7 +69,7 @@ This is implemented by the following code snipped:
 
 You will find the complete scripts under the section [code](https://github.com/digitalhhz/DigitalHHZ2/tree/master/autoML_scripts).
 
-### Testing the model
+### Test
 
 You can test the current model by using cURL with the following command:
 
