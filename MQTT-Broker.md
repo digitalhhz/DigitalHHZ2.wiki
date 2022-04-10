@@ -56,8 +56,10 @@ For example:
 | brightness  | lm      |
 | contact     | bool    |
 
+### Topic definition
+
 Be aware that topics are case-sensitive. [See MQTT-Spec](http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html#_Toc398718109)
-**NEW**
+
 | Type | Stick ID       | Room|Location  | Sensor| 
 | ------- | ------------- |-------------|-----|-----|
 | M5Stick | 1     | 229 | officeAreaDesk1| Vibrations|
@@ -69,17 +71,4 @@ Be aware that topics are case-sensitive. [See MQTT-Spec](http://docs.oasis-open.
 
 _Motion_, _Gesture_, _Vibrations_ and _Contact_ values are sent if value changes, while _temperature_ and _humidity_ are sent every 30 seconds.
 
-
-**OLD**
-| Stick No       | Device Name|Value  | Description| 
-| ------------- |-------------|-----|-----|
-| 1     | m5stick1 | temperature| Get room temperature as float value|
-| 1     | m5stick1 | pressure| Get air pressure as integer value|
-| 1     | m5stick1 | humidity| Get air humidity as integer value|
-| 2     | m5stick2 | motion| Recognize motion. 1 = true, 0 = false.|
-| 3     | m5stick3 | motion| Recognize motion. 1 = true, 0 = false.|
-| 4     | m5stick4 | motion| Recognize motion. 1 = true, 0 = false.|
-| 5     | m5stick5 | motion| Recognize motion. 1 = true, 0 = false.|
-
-_Motion_ values are sent every 3 seconds while _temperature_ , _pressure_ and _humidity_ are sent every 5 seconds. 
 
