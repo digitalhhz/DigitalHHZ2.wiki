@@ -14,6 +14,6 @@ In this project we used the open source framework Evidently for explainability. 
 
 ## Installation
 
-* install evidently
-* install Jupiter notebook (optional) 
+* Install evidently
+* Install Jupiter notebook (optional) 
 
