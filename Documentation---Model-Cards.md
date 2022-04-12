@@ -36,4 +36,4 @@ Finally, the Model Card is generated in html- and markdown-format (depicted here
 ![image](https://user-images.githubusercontent.com/34109730/163030850-a36183fb-e5e4-4999-b79b-4b487132ae40.png)
 
 ## Run and Test
-To keep every documentation aspect consistent and closely related, the Model Card generation runs in the same container as the data and model versioning functionalities of the pipeline. Therefore, please refer to the [Implementation section](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Implementation) on the [Versioning page](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git) recreate, run and test the Model Card generation
+To keep every documentation aspect consistent and closely related, the Model Card generation runs in the same container as the data and model versioning functionalities of the pipeline. Therefore, please refer to the [Implementation section](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Implementation) on the [Versioning page](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git) to recreate, run and test the Model Card generation.
