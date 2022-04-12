@@ -3,6 +3,8 @@ In their 2019 paper [Model Cards for Model Reporting](https://arxiv.org/pdf/1810
 
 To provide such information for every model that the presented ML-pipeline trains, a Model Card is generated which is then stored and versioned along with the respective model. Based on Nicole Sobus' research in her 2021 Bachelors thesis *Explainable artificial intelligence* which includes a comparison between [Google Model Cards](https://modelcards.withgoogle.com/about) and [DAG-Cards](https://doi.org/10.48550/arXiv.2110.13601), Google Model Cards were chosen for usage, because their setup is more intuitive and because they target internal and external users.
 
+The Model Cards are created in html and markdown formats and provide an easy-to-use access for future users to "browse" through the automatically trained models.
+
 ## Implementation
 The Model Cards contain the following fields:
 * Overview
