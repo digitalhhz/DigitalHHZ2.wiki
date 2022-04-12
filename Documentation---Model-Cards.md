@@ -5,7 +5,7 @@ To provide such information for every model that the presented ML-pipeline train
 
 The Model Cards are created in html and markdown formats and provide an easy-to-use access for future users to "browse" through the automatically trained models.
 
-## Implementation
+## Created Model Cards
 The Model Cards contain the following fields:
 * Overview
   * Version
@@ -19,5 +19,8 @@ The Model Cards contain the following fields:
 ![HTML Model Card](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/model-card-html.jpg)
 |:--:|
 | <b>Fig.1 - Model Card (html)</b>|
+
+## Implementation
+
 ## Getting started
 ## Testing
