@@ -16,8 +16,6 @@ The aforementioned [online blockly platform](https://blockly.sensebox.de/) in it
 * [ArduinoJson Library](https://www.arduino.cc/reference/en/libraries/arduinojson/) for the MQTT payload
 * [EzTime Library](https://www.arduino.cc/reference/en/libraries/eztime/) for the timestamp used in the MQTT publishings
 
-## Flowchart
-
 # How to use
 The following section provides information on how to [assemble your SenseBox CO2 Light](Assembly), [setup your Arduino IDE](Setup), [make adjustments in the code](Necessary-Adjustments), and [upload your firmware to your SenseBox CO2 Light](Upload).
 ## Assembly
@@ -55,6 +53,4 @@ In the ezTime library header file the `EZTIME_CACHE_EEPROM` macro must be undefi
 * comment out line 23 `#define EZTIME_CACHE_EEPROM` and line 24 `#define EZTIME_CACHE_NVS`
 * save the file
 
-You are now ready to compile your Arduino SenseBox CO2 Light firmware.
-
-## Upload
+You are now ready to compile and upload your Arduino SenseBox CO2 Light firmware.
