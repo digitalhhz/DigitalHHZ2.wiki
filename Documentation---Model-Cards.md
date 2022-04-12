@@ -16,6 +16,7 @@ The Model Cards contain the following fields:
   * Intended Users
   * Use Cases
 
+See the latest generated Model Card in [markdown](https://github.com/digitalhhz/cogitat/blob/master/modelcard/model_card.md) and [html-format](https://htmlpreview.github.io/?https://github.com/digitalhhz/cogitat/blob/master/modelcard/model_card.html) following these links. For reference a screenshot of the html-version is located below.
 ![HTML Model Card](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/model-card-html.jpg)
 |:--:|
 | <b>Fig.1 - Model Card (html)</b>|
