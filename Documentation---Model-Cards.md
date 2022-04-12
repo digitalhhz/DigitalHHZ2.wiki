@@ -22,6 +22,18 @@ See the latest generated Model Card in [markdown](https://github.com/digitalhhz/
 | <b>Fig.1 - Model Card (html)</b>|
 
 ## Implementation
+Before the Model Card is generated a [python script](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/loadQueryFromS3.py) is run which downloads the database query of the data that was used to train the model from the Minio bucket. This query is integrated in the Model Card to be able to retrieve the exact data used at any given time in the future.
+
+The Model Card generation itself was implemented using the documentation available on [tensorflow.org](https://www.tensorflow.org/responsible_ai/model_card_toolkit/guide) and resulted in a single [python script](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/createModelcard.py) which can be found in this repository.
+
+Firstly, the required libraries are included and the contents of the Model Card are defined in variables. Secondly, an instance of the ModelCardToolkit library is initialized. 
+![image](https://user-images.githubusercontent.com/34109730/163030565-ecee7cab-4657-45bd-bb50-4ebc8413bd3c.png)
+
+which is then filled with aforementioned contents.
+![image](https://user-images.githubusercontent.com/34109730/163030645-6c0806c4-e461-429e-96f5-7d3b6c459dce.png)
+
+Finally, the Model Card is generated in html- and markdown-format (depicted here only html).
+![image](https://user-images.githubusercontent.com/34109730/163030850-a36183fb-e5e4-4999-b79b-4b487132ae40.png)
 
 ## Run and Test
 To keep every documentation aspect consistent and closely related, the Model Card generation runs in the same container as the data and model versioning functionalities of the pipeline. Therefore, please refer to the [Implementation section](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Implementation) on the [Versioning page](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git) recreate, run and test the Model Card generation
