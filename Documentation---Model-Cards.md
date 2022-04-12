@@ -23,5 +23,5 @@ See the latest generated Model Card in [markdown](https://github.com/digitalhhz/
 
 ## Implementation
 
-## Getting started
-## Testing
+## Run and Test
+To keep every documentation aspect consistent and closely related, the Model Card generation runs in the same container as the data and model versioning functionalities of the pipeline. Therefore, please refer to the [Implementation section](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Implementation) on the [Versioning page](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git) recreate, run and test the Model Card generation
