@@ -17,7 +17,7 @@ At the beginning of the Prod DAG any previously trained model that a user has ch
 ### DVC with git and Minio/S3
 In the following it is described how DVC together with git and Minio is used in the presented machine learning pipeline for thorough source control and versioning of the models, Model Cards, and database queries.
 
-DVC is able to version control potentially very large files such as data files or trained ML models. To do that it functions as a linker between the source control tool Git and data stores such as Amazon S3, Google Cloud Storage and more. Any data file or directory that is added to DVC and then saved in the connected data store, a metafile is generated which is directly linked to the original contents of the file or directory. This metafile can then be version controlled with Git. Every version of the file in question that was stored in this way can then be retracted later in time.
+DVC is able to version control potentially very large files such as data files or trained ML models. To do that it functions as a linker between the source control tool Git and data stores such as Amazon S3, Google Cloud Storage and more. For any data file or directory that is added to DVC and then saved in the connected data store, a metafile is generated which is directly linked to the original contents of the file or directory. This metafile can then be version controlled with Git (see Fig.2). Every version of the file in question that was stored in this way can then be retracted later in time. Thus, version control of said file or directory is achieved.
 ![Flowchart](https://dvc.org/img/flow.gif)
 |:--:|
 | <b>Fig.2 - DVC with git (src.: https://dvc.org/img/flow.gif)</b>|
