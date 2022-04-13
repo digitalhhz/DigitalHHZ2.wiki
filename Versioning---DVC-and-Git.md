@@ -39,6 +39,9 @@ Firstly, the previously downloaded model data file directory is added to dvc to 
 
 ### Download - Prod DAG
 The steps taken to retrieve a specific version of a model to deploy to production are combined in the [prod.py-file](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/prod.py) and are the following:
+ * run [dvc-pull.sh](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/dvc-pull.sh): This first cleans the local Git repo and then checks out the specified commit `git checkout $gitcommithash` before pulling the model version that is referenced in the *data.dvc* file to the local file system `dvc pull --remote kilab-remote`.
+ * run [uploadModelAndQueryToS3.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/uploadModelAndQueryToS3.py): This uploads the now available model files to the mlflow-bucket to be used for production. Also, it uploads the query for the model's training data to the evidently bucket for later examination of data drift.
+ * run [git-checkout-master.sh](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/git-checkout-master.sh): This resets the Git checkout to the latest commit on the master branch.
 
 ## Getting started
 include Model Card
