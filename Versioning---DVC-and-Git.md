@@ -29,8 +29,7 @@ As depicted above in Fig. 1 both the Upload and Download parts of the source con
  * Data Version Control DVC
 
 ### Upload - Training DAG
-After a model is trained a model card is .
-The steps that follow are necessary for versioning and are combined in the [training.py-file](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/training.py):
+The steps taken after a model is trained for versioning and data storage are combined in the [training.py-file](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/training.py) and are the following:
  * run [loadModelFromS3.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/loadModelFromS3.py): This downloads all relevant files for the newly trained from the Mlflow-bucket.
  * run [loadQueryFromS3.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/loadQueryFromS3.py): This downloads the database query used to get the model's training data from the database-bucket.
  * run [createModelcard.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/createModelcard.py): This generates the Model Card according to the implementation described [here](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards#Implementation)
@@ -39,6 +38,7 @@ The steps that follow are necessary for versioning and are combined in the [trai
 Firstly, the previously downloaded model data file directory is added to dvc to include it in the versioning and generate the metafile *data.dvc*: `dvc add data --to-remote`. The contents of the data directory are then committed and pushed to the remote data store `dvc commit` & `dvc push --remote kilab-remote`. Now, the newly generated metafile *data.dvc* along with the Model Card and the database query are staged for Git `git add -f ./data.dvc`, `git add modelcard`, `git add query` and committed to Git `git commit -m "Update Model"`. Finally, all the committed changes are pushed to the remote Git repo `git push origin HEAD:master --force`.
 
 ### Download - Prod DAG
+The steps taken to retrieve a specific version of a model to deploy to production are combined in the [prod.py-file](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/prod.py) and are the following:
 
 ## Getting started
 include Model Card
