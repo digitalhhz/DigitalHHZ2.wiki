@@ -5,6 +5,11 @@ In conventional software projects a version control system for source code (e.g 
 In the following it is described how DVC together with git and Minio is used in the presented machine learning pipeline for thorough source control and versioning of the models, Model Cards, and database queries.
 
 ## In the pipeline
+With the previously described [structure of the pipeline](https://github.com/digitalhhz/DigitalHHZ2/wiki/MLPipeline) in mind one can identify the two parts where versioning is required to keep the flow consistent:
+ * at the end of the Training DAG
+ * at the beginning of the Prod DAG
+
+
 ![dvc-container](https://user-images.githubusercontent.com/34109730/163215815-c2f8a3c1-d1ac-4d1b-aaec-d8f1dc870a8f.jpg)
 |:--:|
 | <b>Fig.1 - Versioning in the ML pipeline</b>|
