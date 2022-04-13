@@ -44,6 +44,11 @@ The steps taken to retrieve a specific version of a model to deploy to productio
  * run [git-checkout-master.sh](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/git-checkout-master.sh): This resets the Git checkout to the latest commit on the master branch.
 
 ## Getting started
-include Model Card
+TODO: Describe setup using docker and the dockerfile itself
+
 ## Testing
-include Model Card
+ * Connect to the container using `docker exec -it dvc-control bash`
+ * Navigate to the Git repository using `cd /app/cogitat`
+ * Create a directory named data using `mkdir data`
+ * Create a dummy file using `cat>test.csv` with some content
+ * Run the individual files using `python3 filenam.py` or `bash filename.sh` and validate the results
