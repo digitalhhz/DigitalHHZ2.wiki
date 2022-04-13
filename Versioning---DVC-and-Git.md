@@ -3,6 +3,10 @@ In conventional software projects a version control system for source code (e.g 
 
 In the following it is described how DVC together with git is used in the presented machine learning pipeline for thorough source control and versioning of the models, Model Cards, and database queries.
 
+![Flowchart](https://dvc.org/img/flow.gif)
+|:--:|
+| <b>Fig.1 - DVC with git (src.: https://dvc.org/img/flow.gif)</b>|
+
 ## Implementation
  - In Verbindung mit Model registry des ursprüngl. DAGs bringen.
  - Prod und training dag
