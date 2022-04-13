@@ -1,11 +1,15 @@
 ## Background
+Source control and versioning is a core feat in every software-related project. It is required to track and manage changes in the project and also to retrieve former statuses at a given time.
 In conventional software projects a version control system for source code (e.g git, SVN, etc.) in conjunction with a database (e.g. MySQL, SQLite, etc.) often suffice to keep code and data readily accessible to developers and users in any given version. For an ML project it is also necessary to track and version-control models on top that. Therefore, [Data Version Control (DVC)](https://dvc.org/) was used in this project for storage and versioning the generated models.
 
-In the following it is described how DVC together with git is used in the presented machine learning pipeline for thorough source control and versioning of the models, Model Cards, and database queries.
+In the following it is described how DVC together with git and Minio is used in the presented machine learning pipeline for thorough source control and versioning of the models, Model Cards, and database queries.
+![dvc-container](https://user-images.githubusercontent.com/34109730/163215815-c2f8a3c1-d1ac-4d1b-aaec-d8f1dc870a8f.jpg)
+|:--:|
+| <b>Fig.1 - Versioning in the ML pipeline</b>|
 
 ![Flowchart](https://dvc.org/img/flow.gif)
 |:--:|
-| <b>Fig.1 - DVC with git (src.: https://dvc.org/img/flow.gif)</b>|
+| <b>Fig.2 - DVC with git (src.: https://dvc.org/img/flow.gif)</b>|
 
 ## Implementation
  - In Verbindung mit Model registry des ursprüngl. DAGs bringen.
