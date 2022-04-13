@@ -51,4 +51,4 @@ TODO: Describe setup using docker and the dockerfile itself
  * Navigate to the Git repository using `cd /app/cogitat`
  * Create a directory named data using `mkdir data`
  * Create a dummy file using `cat>test.csv` with some content
- * Run the individual files using `python3 filenam.py` or `bash filename.sh` and validate the results
+ * Run the individual files using `python3 filename.py` or `bash filename.sh` and validate the results
