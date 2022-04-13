@@ -23,8 +23,13 @@ DVC is able to version control potentially very large files such as data files o
 | <b>Fig.2 - DVC with git (src.: https://dvc.org/img/flow.gif)</b>|
 
 ## Implementation
+As explained above there is two portions 
  - In Verbindung mit Model registry des ursprüngl. DAGs bringen.
  - Prod und training dag
+
+As depicted above in Fig. 1 both the Upload and Download parts of the source control and versioning functionalities use the following tools and storages:
+ * Github repository [*cogitat*](https://github.com/digitalhhz/cogitat)
+ * MinIO S3 bucket *dvcstore*
 ## Getting started
 include Model Card
 ## Testing
