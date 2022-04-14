@@ -22,14 +22,27 @@ In this project we used the open source framework Evidently for explainability. 
 
 # Interpretation
 
-
+As can be seen in the evaluation, this consists of the following categories. Feature, Type, Reference Distribution, Current Distribution, the Datadrift and the P-Value. The features consist of the following variables. The time, occupancy, the temperature, the illuminance and the name. The function amounts to constantly comparing the reference data set with the new data set. If the data drift is too large, the system must be retrained.
 
 ![image](https://user-images.githubusercontent.com/83087143/163220770-fd806d9b-4f0b-4a4a-bea3-39fe7a0b990c.png)
 
+## Temperatur 
+
+The temperature is shown in this diagram. The green line is the mean while the green box represents the standard deviation.
+
+The diagram can be interpreted as follows. The week consists of 7 days. For the first 5 curves, a parallel in temperature can be seen, while the last two curves show a drop in temperature. This means that the first 5 curves reflect Monday to Friday. While the last two corners represent the weekend. In the first week, the room was visited on Mondays and Tuesdays, while the room was not visited from Wednesday to Sunday. The heating is probably turned off here on Saturdays and Sundays, which is why there was a drop in temperature. In the third week, there is not much of a difference, suggesting that the room was not visited. Temperatures plummeted over the weekend, suggesting snow. In the 4th week, a larger visitor can be seen in the room again. This theory is supported by the further diagrams.
 
 ![image](https://user-images.githubusercontent.com/83087143/163224650-eb9ebab5-3061-419e-9593-63d6ceb125ea.png)
 
+## Illuminance
+
+As with the temperature, the same distribution can be seen with the illuminance. A longer duration of brightness can also be seen due to the time difference. This is indicated by the higher peak.
+
 ![image](https://user-images.githubusercontent.com/83087143/163226161-02a21699-0bac-4219-8cf0-4aae0406c443.png)
+
+## Occupancy
+
+The occupancy shows whether the room was visited (1) or not visited (0). Viewing the chart supports the previous theories. The room was used sporadically or frequently.
 
 ![image](https://user-images.githubusercontent.com/83087143/163227483-82053ff3-8127-4f50-bde2-0491de2e82b4.png)
 
