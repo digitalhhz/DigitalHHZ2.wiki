@@ -1,3 +1,10 @@
+# Summary
+
+* [What is an experiment repository?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#experiment-repository)
+* [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#the-implementation)
+* [How you can test it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#test)
+* [The Code](https://github.com/digitalhhz/DigitalHHZ2/tree/master/mlflow)
+
 # Experiment Repository
 
 To understand and track the evolution of the AI model, an experiment repository is essential. In such a repository, we can track the improvement or degradation of the model as we use different data, using specific metrics to assess its quality. In Figure 1 is the Experiment Repository in the [MLPipeline](https://github.com/digitalhhz/DigitalHHZ2/wiki/MLPipeline) marked.   
