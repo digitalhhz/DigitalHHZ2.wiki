@@ -9,7 +9,7 @@ The goal of the project is to create an autonomous machine learning pipeline tha
 |Monitoring|evidentlyAI |
 |Logging|Apache Airflow logging|
 |Versioning| DVC|
-|Documentation|Google Model Cards to document the version oft the model, the owners, the licence, the references and the use case|
+|Documentation| [Model Cards](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards) to document the version oft the model, the owners, the licence, the references and the use case|
 
 
 ![ML Pipeline](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/ML_Pipeline.jpg)
