@@ -4,6 +4,7 @@
 * [The Model development](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#model-development)
 * [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#implementation)
 * [How we get the model productive](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#implementation-productive-dag)
+* [How you can test the model](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#test)
 
 
 # Feature Engineering and Model Development
