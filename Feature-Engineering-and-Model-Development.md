@@ -1,3 +1,11 @@
+# Summary
+
+* [What is feature engineering?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#feature-engineering)
+* [The Model development](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#model-development)
+* [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#implementation)
+* [How we get the model productive](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#implementation-productive-dag)
+
+
 # Feature Engineering and Model Development
 
 In order to train an AI model, features must be extracted from the raw data. This process is called feature engineering. After feature engineering, the AI model can be trained on the basis of these features. In the overview of the [MLPipeline](https://github.com/digitalhhz/DigitalHHZ2/wiki/MLPipeline) the Feature Engineering is the process after the data collection and data provision. In Figure 1 the process steps Feature Engineering and Experimental Pipeline are marked. In the following, these processes and their implementation in the DHHZ are explained.
