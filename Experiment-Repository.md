@@ -1,7 +1,7 @@
 # Summary
 
 * [What is an experiment repository?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#experiment-repository)
-* [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#the-implementation)
+* [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#implementation)
 * [How you can test it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#test)
 * [The Code](https://github.com/digitalhhz/DigitalHHZ2/tree/master/mlflow)
 
