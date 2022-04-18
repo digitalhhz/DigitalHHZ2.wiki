@@ -4,6 +4,7 @@
 * [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#implementation)
 * [How you can test it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#test)
 * [The Code](https://github.com/digitalhhz/DigitalHHZ2/tree/master/mlflow)
+* [How to use the mlflow API](https://github.com/digitalhhz/DigitalHHZ2/blob/master/autoML_scripts/training/KI_Lab_training.py)
 
 # Experiment Repository
 
@@ -49,6 +50,11 @@ For the possibility to store the results of the metrics we use a SQL database in
         depends_on: 
             - db
 
+To save the data, they are transferred to the mlflow server via an API. In the following a script is shown in which the results of the AI model are sent to the MLflow server.
+
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/mlflow_code.png)
+
+You can find the complete script under the [code section of autoML](https://github.com/digitalhhz/DigitalHHZ2/blob/master/autoML_scripts/training/KI_Lab_training.py).
 
 ## Test
 
