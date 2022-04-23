@@ -60,4 +60,4 @@ TODO: Describe setup using docker and the dockerfile itself
  * Navigate to the Git repository using `cd /app/cogitat`
  * Create a directory named data using `mkdir data`
  * Create a dummy file using `cat>test.csv` with some content
- * Run the individual files using `python3 filename.py` or `bash filename.sh` and validate the results
+ * Run the individual files in the order that is given above, using `python3 filename.py` or `bash filename.sh` (excluding [training.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/training.py) and [prod.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/prod.py)) and validate the expected results after each execution
