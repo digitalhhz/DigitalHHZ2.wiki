@@ -56,3 +56,8 @@ In the ezTime library header file the `EZTIME_CACHE_EEPROM` macro must be undefi
 You are now ready to compile and upload your Arduino SenseBox CO2 Light firmware.
 
 ## Upload
+To compile and upload the [Sensebox_mqtt](https://github.com/digitalhhz/DigitalHHZ2/blob/master/SenseBox/sensebox_mqtt.ino) code to your Sensebox please follow these steps in your Arduino IDE:
+
+Select the senseBox MCU as your target board | Select your senseBox' COM-Port | Press Upload - the code will now be compiled and uploaded to your senseBox
+:------------------------:|:-------------------------:|:-------------------------:
+![image](https://user-images.githubusercontent.com/34109730/164893014-93c278b1-1c99-4d89-ac71-f73395d42158.png)  | ![image](https://user-images.githubusercontent.com/34109730/164893032-a290e6af-bb87-4f04-9afb-7cc632f3f8ee.png) |  ![image](https://user-images.githubusercontent.com/34109730/164893049-cfb54dca-7d2f-4ee9-8561-29c9883f154d.png)
