@@ -4,8 +4,7 @@
 * [What are the contents of our model cards](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards#Created-Model-Cards)
 * [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards#implementation)
 * [How you can reproduce and test it Versioning page)](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards#Run-and-test)
-* [How to generate a Model Card](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_scripts/createModelcard.py)
-* [Docker files](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc)
+* [Source file](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_scripts/createModelcard.py)
 
 ## Background
 In their 2019 paper [Model Cards for Model Reporting](https://arxiv.org/pdf/1810.03993.pdf) Mitchell et al. introduced their framework of Model Cards as a form of documentation accompanying AI models. The proposed Model Cards represent a concentration of core information on trained AI models in a human-readable and -understandable format with the goal of clarifying e.g. the model's details, version, training data, intended use cases and limitations to the user.
