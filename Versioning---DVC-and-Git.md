@@ -1,4 +1,4 @@
-# Summary
+## Summary
 
 * [What is versioning used for and how does it work](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Background)
 * [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#implementation)
