@@ -64,6 +64,15 @@ The steps taken to retrieve a specific version of a model to deploy to productio
 ## Getting started
 TODO: Describe setup using docker and the dockerfile itself
 
+### .env file
+Create a .env file in the Dockerfile's directory in which the following lines identifiers need to be included and the resepective values need to be specified:
+```
+S3_USER_DVC="your-dvc-s3-bucket-user-name"
+S3_SECRET_DVC="your-dvc-s3-bucket-secret-name"
+GIT_USER="your-git-user-name"
+GIT_ACCESS_TOKEN="your-git-personal-access-token"
+```
+
 ## Testing
  * Connect to the dvc-container using `docker exec -it dvc-control bash`
  * Navigate to the Git repository using `cd /app/cogitat`
