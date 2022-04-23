@@ -30,7 +30,7 @@ Note: See [this page](https://en.docs.sensebox.de/hardware/bee-wifi/) to test yo
 5. Follow the steps described in [the necessary adjustments](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#Necessary-adjustments) and [the upload](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#Upload) sections
 
 ## Necessary adjustments
-For your SenseBox CO2 Light to be integrated into the DHHZ infrastructure it is necessary to adjust [the following macros](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#Parameters) according to your SenseBox' Wifi and MQTT connections and its location. Additionally, there is a mandatory change to the ezTime library which is explained in the [ezTime section](#ezTime).
+For your SenseBox CO2 Light to be integrated into the DHHZ infrastructure it is necessary to adjust [the following macros](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#Parameters) according to your SenseBox' Wifi and MQTT connections and its location. Additionally, there is a mandatory change to the ezTime library which is explained in the [ezTime section](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#ezTime).
 ### Parameters
 WiFi defines
 * `#define WIFI_SSID  "your_wifi_ssid"`
