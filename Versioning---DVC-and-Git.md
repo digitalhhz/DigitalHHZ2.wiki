@@ -65,7 +65,7 @@ The steps taken to retrieve a specific version of a model to deploy to productio
 TODO: Describe setup using docker and the dockerfile itself
 
 ## Testing
- * Connect to the container using `docker exec -it dvc-control bash`
+ * Connect to the dvc-container using `docker exec -it dvc-control bash`
  * Navigate to the Git repository using `cd /app/cogitat`
  * Create a directory named data using `mkdir data`
  * Create a dummy file using `cat>test.csv` and add some content
