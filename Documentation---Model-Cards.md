@@ -32,7 +32,7 @@ See the latest generated Model Card in [markdown](https://github.com/digitalhhz/
 | <b>Fig.1 - Model Card (html)</b>|
 
 ## Implementation
-Before the Model Card is generated a [python script](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/loadQueryFromS3.py) is run which downloads the database query of the data that was used to train the model from the Minio bucket. This query is integrated in the Model Card to be able to retrieve the exact data used at any given time in the future.
+Before the Model Card is generated a [python script](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/loadQueryFromS3.py) is run which downloads the database query of the data that was used to train the model from the Minio bucket. This query is integrated in the Model Card to be able to retrieve the exact training data used at any given time in the future.
 
 The Model Card generation itself was implemented using the documentation available on [tensorflow.org](https://www.tensorflow.org/responsible_ai/model_card_toolkit/guide) and resulted in a single [python script](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/createModelcard.py) which can be found in this repository.
 
