@@ -74,7 +74,7 @@ S3_SECRET_DVC="your-dvc-s3-bucket-secret-name"
 GIT_USER="your-git-user-name"
 GIT_ACCESS_TOKEN="your-git-personal-access-token"
 ```
-Finally start the Docker container using the [DVC docker-compose](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_docker/docker-compose.yml).
+Finally start the Docker container using the [DVC docker-compose yaml-file](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_docker/docker-compose.yml).
 
 ## Testing
  * Connect to the dvc-container using `docker exec -it dvc-control bash`
