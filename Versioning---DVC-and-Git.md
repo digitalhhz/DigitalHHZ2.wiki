@@ -67,7 +67,7 @@ To reproduce this portion of the pipeline one needs the following:
  * Git user with a personal access token to the [Cogitat repository](https://github.com/digitalhhz/cogitat)
  * docker installed on the host machine
 
-Copy the [DVC Docker-directory](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_docker) to your machine. Then create an .env file in that directory in which the following identifiers need to be included and the resepective values (your credentials) need to be specified:
+Copy the [DVC Docker-directory](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_docker) to your machine and copy the [dvc-scripts directory](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_scripts) into this folder and rename it to "scripts". Then create an .env file in the DVC Docker directory in which the following identifiers need to be included and the resepective values (your credentials) need to be specified:
 ```
 S3_USER_DVC="your-dvc-s3-bucket-user-name"
 S3_SECRET_DVC="your-dvc-s3-bucket-secret-name"
