@@ -9,15 +9,24 @@
 
 ## Background
 Source control and versioning is a core feat in every software-related project. It is required to track and manage changes in the project and also to retrieve former statuses at a given time.
+
 In conventional software projects a version control system for source code (e.g git, SVN, etc.) in conjunction with a database (e.g. MySQL, SQLite, etc.) often suffice to keep code and data readily accessible to developers and users in any given version. For an ML project it is also necessary to track and version-control models on top that. Therefore, [Data Version Control (DVC)](https://dvc.org/) was used in this project for storage and versioning of the generated models.
+
+In our pipeline
 
 ### In the pipeline
 With the previously described [structure of the pipeline](https://github.com/digitalhhz/DigitalHHZ2/wiki/MLPipeline#Identification) in mind one can identify the two parts where versioning is required to keep the flow consistent (see Fig.1):
- * at the end of the *Training DAG* (referred to as _Upload or Push_)
- * at the beginning of the *Prod DAG* (referred to as _Download or Pull_)
+ * at the end of the *Training DAG* putting files under version control (referred to as _Upload or Push_)
+ * at the beginning of the *Prod DAG* retrieving given versions of files (referred to as _Download or Pull_)
 
 At the end of the Training DAG the model, other relevant metafiles such as the query and the Model Card that were generated in the previous steps of the Training DAG need to be stored and versioned.
 At the beginning of the Prod DAG any previously trained model that a user has chosen (e.g. based on the contents of its Model Card) needs to be retrieved from the storage by using its versioning information to put it into production and run further tests. Both, these functionalities are provided by the dvc-container in the pipeline.
+
+In our pipeline the following files and information are version controlled:
+ * the [model development stage's](https://github.com/digitalhhz/DigitalHHZ2/wiki/Feature-Engineering-and-Model-Development#model-development) output files (e.g. the 'pickle'-file serialized as '*.pkl, as well as )
+ * the leaderboard of the [experiment repository](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository)
+ * the [Model Card](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards) that was generated using the model's metadata
+ * the query that was used to get the model's training data from the database
 
 ![dvc-container](https://user-images.githubusercontent.com/34109730/163215815-c2f8a3c1-d1ac-4d1b-aaec-d8f1dc870a8f.jpg)
 |:--:|
@@ -39,7 +48,7 @@ As depicted above in Fig. 1 both the Upload and Download parts of the source con
 
 ### Upload - Training DAG
 The steps taken after a model is trained for versioning and data storage are combined in the [training.py-file](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/training.py) and are the following:
- * run [loadModelFromS3.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/loadModelFromS3.py): This downloads all relevant files for the newly trained from the Mlflow-bucket.
+ * run [loadModelFromS3.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/loadModelFromS3.py): This downloads all relevant files for the newly trained model from the Mlflow-bucket.
  * run [loadQueryFromS3.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/loadQueryFromS3.py): This downloads the database query used to get the model's training data from the database-bucket.
  * run [createModelcard.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/createModelcard.py): This generates the Model Card according to the implementation described [here](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards#Implementation)
  * run [dvc-push.sh](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/dvc-push.sh): This last step is the most important and is explained in detail below
@@ -59,5 +68,5 @@ TODO: Describe setup using docker and the dockerfile itself
  * Connect to the container using `docker exec -it dvc-control bash`
  * Navigate to the Git repository using `cd /app/cogitat`
  * Create a directory named data using `mkdir data`
- * Create a dummy file using `cat>test.csv` with some content
- * Run the individual files in the order that is given above, using `python3 filename.py` or `bash filename.sh` (excluding [training.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/training.py) and [prod.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/prod.py)) and validate the expected results after each execution
+ * Create a dummy file using `cat>test.csv` and add some content
+ * Run the individual files in the order that is given above, using `python3 /app/scripts/filename.py` or `bash /app/scripts/filename.sh` (excluding [training.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/training.py) and [prod.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/prod.py)) and validate the expected behavior by checking your MinIO buckets, the '/app/cogitat/' directory in your dvc-container and the [Cogitat repository](https://github.com/digitalhhz/cogitat) after every execution
