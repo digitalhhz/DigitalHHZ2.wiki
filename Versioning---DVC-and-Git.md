@@ -1,8 +1,17 @@
+# Summary
+
+* [What is versioning used for and how does it work](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Background)
+* [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#implementation)
+* [How you can reproduce it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#Getting-started)
+* [How you can test it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository#Test)
+* [Docker files](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc)
+* [Source files](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_scripts)
+
 ## Background
 Source control and versioning is a core feat in every software-related project. It is required to track and manage changes in the project and also to retrieve former statuses at a given time.
 In conventional software projects a version control system for source code (e.g git, SVN, etc.) in conjunction with a database (e.g. MySQL, SQLite, etc.) often suffice to keep code and data readily accessible to developers and users in any given version. For an ML project it is also necessary to track and version-control models on top that. Therefore, [Data Version Control (DVC)](https://dvc.org/) was used in this project for storage and versioning the generated models.
 
-## In the pipeline
+### In the pipeline
 With the previously described [structure of the pipeline](https://github.com/digitalhhz/DigitalHHZ2/wiki/MLPipeline#Identification) in mind one can identify the two parts where versioning is required to keep the flow consistent (see Fig.1):
  * at the end of the *Training DAG* (referred to as _Upload or Push_)
  * at the beginning of the *Prod DAG* (referred to as _Download or Pull_)
