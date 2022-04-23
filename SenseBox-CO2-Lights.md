@@ -26,7 +26,7 @@ Note: See [this page](https://en.docs.sensebox.de/hardware/bee-wifi/) to test yo
 1. Download the Arduino IDE from the [Arduino downloads page](https://www.arduino.cc/en/software)
 2. Install the [SenseBox SAMD Boards support-package](https://en.docs.sensebox.de/arduino/board-support-package-installieren/)
 3. Install the Arduino libraries referenced in [the Libraries section](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#Libraries)
-4. Download the source code from --- LINK REQUIRED --- and open it in the Arduino IDE
+4. Download the source code from the [DigitalHHZ2 repository](https://github.com/digitalhhz/DigitalHHZ2/blob/master/SenseBox/sensebox_mqtt.ino) and open it in the Arduino IDE
 5. Follow the steps described in [the necessary adjustments](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#Necessary-adjustments) and [the upload](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#Upload) sections
 
 ## Necessary adjustments
