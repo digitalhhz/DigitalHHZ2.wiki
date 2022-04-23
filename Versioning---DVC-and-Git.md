@@ -10,7 +10,7 @@
 ## Background
 Source control and versioning is a core feat in every software-related project. It is required to track and manage changes in the project and also to retrieve former statuses at a given time.
 
-In conventional software projects a version control system for source code (e.g git, SVN, etc.) in conjunction with a database (e.g. MySQL, SQLite, etc.) often suffice to keep code and data readily accessible to developers and users in any given version. For an ML project it is also necessary to track and version-control models on top that. Therefore, [Data Version Control (DVC)](https://dvc.org/) was used in this project for storage and versioning of the generated models.
+In conventional software projects a version control system for source code (e.g git, SVN, etc.) in conjunction with a database (e.g. MySQL, SQLite, etc.) often suffice to keep code and data readily accessible to developers and users in any given version. For an ML project it is also necessary to **track and version-control models on top** that. Therefore, [Data Version Control (DVC)](https://dvc.org/) was used in this project for storage and versioning of the generated models.
 
 In our pipeline
 
