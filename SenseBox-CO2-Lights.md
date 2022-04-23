@@ -54,3 +54,5 @@ In the ezTime library header file the `EZTIME_CACHE_EEPROM` macro must be undefi
 * save the file
 
 You are now ready to compile and upload your Arduino SenseBox CO2 Light firmware.
+
+## Upload
