@@ -3,7 +3,7 @@
 * [What is versioning used for and how does it work](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Background)
 * [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#implementation)
 * [How you can reproduce it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Getting-started)
-* [How you can test it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Test)
+* [How you can test it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Testing)
 * [Docker files](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc)
 * [Source files](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_scripts)
 
