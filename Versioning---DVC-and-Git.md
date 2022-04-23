@@ -80,5 +80,5 @@ Finally start the Docker container using the [DVC docker-compose yaml-file](http
  * Connect to the dvc-container using `docker exec -it dvc-control bash`
  * Navigate to the Git repository using `cd /app/cogitat`
  * Create a directory named data using `mkdir data`
- * Create a dummy file using `cat>test.csv` and add some content
+ * Create a dummy file in the data directory using `cat>test.csv` and add some content
  * Run the individual files in the order that is given above, using `python3 /app/scripts/filename.py` or `bash /app/scripts/filename.sh` (excluding [training.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/training.py) and [prod.py](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/prod.py)) and validate the expected behavior by checking your MinIO buckets, the '/app/cogitat/' directory in your dvc-container and the [Cogitat repository](https://github.com/digitalhhz/cogitat) after every execution
