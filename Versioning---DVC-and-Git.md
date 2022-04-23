@@ -64,7 +64,7 @@ The steps taken to retrieve a specific version of a model to deploy to productio
 ## Getting started
 To reproduce this portion of the pipeline one needs the following:
  * S3 bucket credentials for DVC (access-key and secret-key)
- * Git user with a personal access token to the [Cogitat repository](https://github.com/digitalhhz/cogitat))
+ * Git user with a personal access token to the [Cogitat repository](https://github.com/digitalhhz/cogitat)
  * docker installed on the host machine
 
 Copy the [DVC Docker-directory](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_docker) to your machine. Then create an .env file in that directory in which the following identifiers need to be included and the resepective values (your credentials) need to be specified:
