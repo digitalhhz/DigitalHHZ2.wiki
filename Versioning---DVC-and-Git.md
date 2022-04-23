@@ -62,16 +62,19 @@ The steps taken to retrieve a specific version of a model to deploy to productio
  * run [git-checkout-master.sh](https://github.com/digitalhhz/DigitalHHZ2/blob/master/dvc_scripts/git-checkout-master.sh): This resets the Git checkout to the latest commit on the master branch.
 
 ## Getting started
-TODO: Describe setup using docker and the dockerfile itself
+To reproduce this portion of the pipeline one needs the following:
+ * S3 bucket credentials for DVC (access-key and secret-key)
+ * Git user with a personal access token to a repository (such as [Cogitat repository](https://github.com/digitalhhz/cogitat))
+ * docker installed on the host machine
 
-### .env file
-Create a .env file in the Dockerfile's directory in which the following lines identifiers need to be included and the resepective values need to be specified:
+Copy the [DVC Docker-directory](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_docker) to your machine. Then create an .env file in that directory in which the following identifiers need to be included and the resepective values (your credentials) need to be specified:
 ```
 S3_USER_DVC="your-dvc-s3-bucket-user-name"
 S3_SECRET_DVC="your-dvc-s3-bucket-secret-name"
 GIT_USER="your-git-user-name"
 GIT_ACCESS_TOKEN="your-git-personal-access-token"
 ```
+Finally start the Docker container using the [DVC docker-compose](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_docker/docker-compose.yml).
 
 ## Testing
  * Connect to the dvc-container using `docker exec -it dvc-control bash`
