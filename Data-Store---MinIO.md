@@ -1,6 +1,6 @@
 ## Summary
 * [Why do we need MinIO?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#motivation)
-* [How to install MinIO?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#getting)
+* [How to install MinIO?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#getting-started)
 * [Further steps to integrate MinIO in the ML Pipeline?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#implementation)
 * [How to Test if everything works correctly?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#test)
 
