@@ -69,5 +69,7 @@
 &emsp; &emsp; - [Getting started](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#getting-started) <br />
 &emsp; &emsp; - [Testing](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#testing)
 * ### [Monitoring & Explainability](https://github.com/digitalhhz/DigitalHHZ2/wiki/Monitoring-&-Explainability)
-
+&emsp; &emsp; - [Motivation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Monitoring-&-Explainability#motivation) <br />
+&emsp; &emsp; - [Getting Started](https://github.com/digitalhhz/DigitalHHZ2/wiki/Monitoring-&-Explainability#getting-started) <br />
+&emsp; &emsp; - [Interpretation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Monitoring-&-Explainability#interpretation) <br />
 ***
