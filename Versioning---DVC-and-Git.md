@@ -4,7 +4,7 @@
 * [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#implementation)
 * [How you can reproduce it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Getting-started)
 * [How you can test it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Testing)
-* [Docker files](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc)
+* [Docker files](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_docker)
 * [Source files](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_scripts)
 
 ## Background
