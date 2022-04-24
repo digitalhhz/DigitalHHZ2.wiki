@@ -3,7 +3,7 @@
 * [Raspberry Pi setup](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker#raspberry-pi-setup)
 * [Download Mosquitto Broker](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker#download-mosquitto-broker)
 * [Set a static IP on the Raspberry Pi](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker#set-a-static-ip-o-the-Raspberry-Pi)
-* [Establish a connection to the MQTT broker](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker#establish-a-connection-to-the-mqtt-broker
+* [Establish a connection to the MQTT broker](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker#establish-a-connection-to-the-mqtt-broker)
 * [Possible device-types](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker#possible-device-types)
 * [Possible sensor-types](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker#possible-sensor-types)
 * [Topic definition](https://github.com/digitalhhz/DigitalHHZ2/wiki/MQTT-Broker#topic-definition)
