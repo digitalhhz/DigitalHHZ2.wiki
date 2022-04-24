@@ -1,8 +1,8 @@
 ## Summary
-* [Why do we need Airflow?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#motivation)
-* [How to install Airflow?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#getting-started)
-* [Further steps to integrate Airflow in the ML Pipeline?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#implementation)
-* [How to Test if everything works correctly?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#test)
+* [Why do we need Airflow?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Orchestrator---Airflow#motivation)
+* [How to install Airflow?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Orchestrator---Airflow#getting-started)
+* [Further steps to integrate Airflow in the ML Pipeline?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Orchestrator---Airflow#implementation)
+* [How to Test if everything works correctly?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Orchestrator---Airflow#test)
 
 ## Motivation
 To orchestrate all the tasks to the services we need a tool which tells the services when they have to execute a certain task.
