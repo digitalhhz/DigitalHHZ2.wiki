@@ -1,3 +1,10 @@
+* [What is versioning used for and how does it work](https://github.com/digitalhhz/DigitalHHZ2/wiki/Monitoring---Motivation)
+* [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#implementation)
+* [How you can reproduce it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Getting-started)
+* [How you can test it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Testing)
+* [Docker files](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_docker)
+* [Source files](https://github.com/digitalhhz/DigitalHHZ2/tree/master/dvc_scripts)
+
 # Motivation 
 
 Today, data is generated and evaluated everywhere. When you enter data into a system, you expect a result. This way you can understand what the system has been doing. This understanding is called explainability. The more complex the processes become, the more difficult it becomes to explain them. However, this is a prerequisite in order to be able to understand the system and thus be able to bring security with you. This is where surveillance comes into play. Monitoring and explainability go hand in hand in data analysis.
