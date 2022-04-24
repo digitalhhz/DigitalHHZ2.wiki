@@ -1,8 +1,8 @@
 ## Summary
-* [Why do we need MinIO?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO##motivation)
-* [How to install MinIO?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO##geeting-started)
-* [Further steps to integrate MinIO in the ML Pipeline?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO##implementation)
-* [How to Test if everything works correctly?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO##test)
+* [Why do we need MinIO?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#motivation)
+* [How to install MinIO?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#geeting-started)
+* [Further steps to integrate MinIO in the ML Pipeline?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#implementation)
+* [How to Test if everything works correctly?](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#test)
 
 ## Motivation
 A Machine Learning Pipeline produces many different artifacts. 
