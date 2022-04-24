@@ -1,4 +1,4 @@
-* [What is versioning used for and how does it work](https://github.com/digitalhhz/DigitalHHZ2/wiki/Monitoring---Motivation)
+* 
 * [How we implemented it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#implementation)
 * [How you can reproduce it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Getting-started)
 * [How you can test it](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#Testing)
@@ -9,20 +9,20 @@
 
 Today, data is generated and evaluated everywhere. When you enter data into a system, you expect a result. This way you can understand what the system has been doing. This understanding is called explainability. The more complex the processes become, the more difficult it becomes to explain them. However, this is a prerequisite in order to be able to understand the system and thus be able to bring security with you. This is where surveillance comes into play. Monitoring and explainability go hand in hand in data analysis.
 
-In this project we used the open source framework Evidently for explainability. This framework allows the user to test, evaluate and monitor ML models. The model is trained with a data set and then receives the data set that is to be tested. After profiling, the data is output in a dashboard and thus presented visually to the user. 3 report options can be displayed to the user. These are Data Drift, Model Drift and Model Performance. This ensures both monitoring and explainability. In summary, the functionality can be described as follows. The data is loaded and then analyzed for drift. If a data drift is detected, this drift is displayed on the dashboard. Now it is important to understand this drift. Depending on which variables are output, the user has the option of explaining this drift exactly.
+In this project we used the open source framework [Evidently](https://docs.evidentlyai.com) for explainability. This framework allows the user to test, evaluate and monitor ML models. The model is trained with a data set and then receives the data set that is to be tested. After profiling, the data is output in a dashboard and thus presented visually to the user. 3 report options can be displayed to the user. These are [Data Drift ](https://docs.evidentlyai.com/reports/data-drift), [Target Drift](https://github.com/evidentlyai/evidently#1-interactive-visual-reports) and [Model Performance](https://github.com/evidentlyai/evidently#1-interactive-visual-reports). This ensures both monitoring and explainability. In summary, the functionality can be described as follows. The data is loaded and then analyzed for drift. If a data drift is detected, this drift is displayed on the dashboard. Now it is important to understand this drift. Depending on which variables are output, the user has the option of explaining this drift exactly.
 ***
 
 # Getting Started
 
 ## Prerequirements of the remote host
 
-* Docker installed
-* Docker Compose installed
+* [Docker installed](https://docs.docker.com/get-docker/)
+* [Docker Compose installed](https://docs.docker.com/compose/install/)
 
 ## Installation
 
-* Install evidently
-* Install Jupiter notebook (optional) 
+* [Install evidently](https://github.com/evidentlyai/evidently#3-Installing-from-PyPI)
+*
 
 
 ***
