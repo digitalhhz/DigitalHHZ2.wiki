@@ -1,3 +1,9 @@
+# Summary
+
+* [Overview](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#overview)
+* [Firmware](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#firmware)
+* [How to use](https://github.com/digitalhhz/DigitalHHZ2/wiki/SenseBox-CO2-Lights#how-to-use)
+
 # Overview
 [SenseBox CO2 Lights](https://sensebox.de/en/products-co2.html) are easy-to-use DIY kits to build a CO2-Light, targeted at educational use cases. Consisting of a microcontroller unit, CO2 and temperature sensors, an OLED-Display, and a LED-board, their hardware is easy to assemble and start up. To allow for low-code firmware development, an [online blockly platform](https://blockly.sensebox.de/) is offered.
 
