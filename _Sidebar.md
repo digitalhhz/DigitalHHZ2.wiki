@@ -40,7 +40,7 @@
 
 ## [MLPipeline](https://github.com/digitalhhz/DigitalHHZ2/wiki/MLPipeline)
 * ### [Data Store - MinIO](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO)
-&emsp; &emsp; - [Motivation(https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#motivation)<br />
+&emsp; &emsp; - [Motivation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#motivation) <br />
 &emsp; &emsp; - [Getting Started](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#getting-started) <br />
 &emsp; &emsp; - [Implementation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#implementation) <br />
 &emsp; &emsp; - [Test](https://github.com/digitalhhz/DigitalHHZ2/wiki/Data-Store---MinIO#test)
