@@ -4,8 +4,8 @@ The goal of the project is to create an autonomous machine learning pipeline tha
 
 | Software practice               | Implementation
 |:-------------------------------:|:-------------------------------:|
-|Continuous Integration|Apache Airflow|
-|Continuous Deployment|Apache Airflow|
+|Continuous Integration|Apache Airflow to schedule the creation of machine learning artifacts|
+|Continuous Deployment|Apache Airflow to automatically deploy new models to a production environment|
 |Monitoring|evidentlyAI |
 |Logging|Apache Airflow logging, [MLflow](https://github.com/digitalhhz/DigitalHHZ2/wiki/Experiment-Repository) for the logging of the model improvement through metrics.
 |Versioning| [DVC](https://dvc.org/) with Git and [S3 using MinIO](https://min.io/) to source control code, data and models|
