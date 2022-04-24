@@ -1,6 +1,14 @@
-# DockerPi Sensor Hub Development Board SKU: EP-0106
-# Overview
+# Summary
 
+* [Overview](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU%3A-EP-0106#overview)
+* [Features](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU%3A-EP-0106#features)
+* [Submodules  ](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU%3A-EP-0106#submodules)
+* [Libraries](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU%3A-EP-0106#libraries)
+* [Firmware](https://github.com/digitalhhz/DigitalHHZ2/wiki/DockerPi-Sensor-Hub-Development-Board-SKU%3A-EP-0106#firmware)
+
+
+
+# Overview
 
 The [DockerPi](https://wiki.52pi.com/index.php/DockerPi_Sensor_Hub_Development_Board_SKU:_EP-0106) SensorHub for obtaining environmental parameters in the Internet of Things.
 The DockerPi contains various sensors such as: 
@@ -16,7 +24,7 @@ For example, the temperature of the temperature sensor can be used to control th
 The thermal infrared sensor can detect if someone is in the living room. 
 In this project the sensor hub was operated with the help of a RaspberryPi Zero W. Python was used as the programming language.
 
-## Features
+# Features
 
 * DockerPi Series
 * Programmable
@@ -47,13 +55,13 @@ All [register](https://wiki.52pi.com/index.php/DockerPi_Sensor_Hub_Development_B
 `enable > yes`
 
 
-## Submodels  
+# Submodules  
 
 MQTT Client 
 
 Implements the [NTP](https://en.wikipedia.org/wiki/Network_Time_Protocol) and WiFi connection, and the MQTT client for publishing messages to the MQTT Broker.
 
-Libraries
+# Libraries
 
 * [paho.mqtt.client as mqttclient ](https://www.eclipse.org/paho/index.php?page=clients/python/index.php)for MQTT messaging.
 * [json](https://docs.python.org/3/library/json.html) Implements functions to create json strings as payload for the MQTT messages.
@@ -61,7 +69,7 @@ Libraries
 * [datetime](https://docs.python.org/3/library/time.html) for formatted time and date strings.
 * [socket](https://docs.python.org/3/library/socket.html) for publishing it's IP address. 
 
-Firmware
+# Firmware
 
 After the registers have been initialized, the values ​​are stored in a buffer. Here are values ​​like
 temperature sensors
