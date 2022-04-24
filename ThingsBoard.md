@@ -1,3 +1,9 @@
+# Summary
+
+* [What is ThingsBoard?](https://github.com/digitalhhz/DigitalHHZ2/wiki/what-is-thingsboard?)
+* [How do we use ThingsBoard?](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#how-do-we-use-thingsboard?)
+* [Device Management](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#device-management)
+* [Appliance Management](https://github.com/digitalhhz/DigitalHHZ2/wiki/ThingsBoard#appliance-management)
 
 # What is ThingsBoard?
 ThingsBoard is an open-source IoT platform that enables rapid development, management, and scaling of IoT projects. Our goal is to provide the out-of-the-box IoT cloud or on-premises solution that will enable server-side infrastructure for your IoT applications.
