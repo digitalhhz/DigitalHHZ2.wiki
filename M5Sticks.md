@@ -1,4 +1,12 @@
-# M5Sticks
+# Summary
+
+* [Overview](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#overview)
+* [Firmware](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#firmware)
+* [Submodules](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#submodules)
+* [ENV-HAT](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#env-had)
+* [Window Contact](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#window-contact)
+* [Gesture Sensor](https://github.com/digitalhhz/DigitalHHZ2/wiki/M5Sticks#gesture-sensor)
+* [The code](https://github.com/digitalhhz/DigitalHHZ2/tree/master/M5sticks)
 
 # Overview
 [M5StickC](https://shop.m5stack.com/products/stick-c?variant=17203451265114) is a mini M5Stack, powered by ESP32. It is a portable, easy-to-use, open source, IoT development board. For programming the M5StickCs are different platforms available, as UIFlow, MicroPython and Arduino. In this project PlatformIO was used to program the devices in c++.
