@@ -64,6 +64,10 @@
 &emsp; &emsp; - [Implementation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards#implementation) <br />
 &emsp; &emsp; - [Run and Test](https://github.com/digitalhhz/DigitalHHZ2/wiki/Documentation---Model-Cards#run-and-test)
 * ### [Versioning - DVC and git](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git)
+&emsp; &emsp; - [Background](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#background) <br />
+&emsp; &emsp; - [Implementation](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#implementation) <br />
+&emsp; &emsp; - [Getting started](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#getting-started) <br />
+&emsp; &emsp; - [Testing](https://github.com/digitalhhz/DigitalHHZ2/wiki/Versioning---DVC-and-Git#testing)
 * ### [Monitoring & Explainability](https://github.com/digitalhhz/DigitalHHZ2/wiki/Monitoring-&-Explainability)
 
 ***
