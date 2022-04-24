@@ -21,8 +21,8 @@ In this project we used the open source framework [Evidently](https://docs.evide
 
 ## Installation
 
-* [Install evidently](https://github.com/evidentlyai/evidently#3-Installing-from-PyPI)
-*
+* [Install evidently](https://github.com/evidentlyai/evidently#woman_technologist-installing-from-pypi)
+* [Install Jupiter Notebook (optional)](https://github.com/evidentlyai/evidently#mac-os-and-linux)
 
 
 ***
@@ -33,7 +33,7 @@ As can be seen in the evaluation, this consists of the following categories. Fea
 
 ![image](https://user-images.githubusercontent.com/83087143/163220770-fd806d9b-4f0b-4a4a-bea3-39fe7a0b990c.png)
 |:--:|
-| <b>Fig.1 - Versioning in the ML pipeline</b>|
+| <b>Fig.1 - Drift detection </b>|
 
 ## Temperature 
 
@@ -43,7 +43,7 @@ The diagram can be interpreted as follows. The week consists of 7 days. For the 
 
 ![image](https://user-images.githubusercontent.com/83087143/163224650-eb9ebab5-3061-419e-9593-63d6ceb125ea.png)
 |:--:|
-| <b>Fig.1 - Versioning in the ML pipeline</b>|
+| <b>Fig.2 - Temperature </b>|
 
 
 
@@ -53,7 +53,7 @@ As with the temperature, the same distribution can be seen with the illuminance.
 
 ![image](https://user-images.githubusercontent.com/83087143/163226161-02a21699-0bac-4219-8cf0-4aae0406c443.png)
 |:--:|
-| <b>Fig.1 - Versioning in the ML pipeline</b>|
+| <b>Fig.3 - Illuminance </b>|
 
 
 ## Occupancy
@@ -62,7 +62,7 @@ The occupancy shows whether the room was visited (1) or not visited (0). Viewing
 
 ![image](https://user-images.githubusercontent.com/83087143/163227483-82053ff3-8127-4f50-bde2-0491de2e82b4.png)
 |:--:|
-| <b>Fig.1 - Versioning in the ML pipeline</b>|
+| <b>Fig.4 - Occupancy </b>|
 
 
 
