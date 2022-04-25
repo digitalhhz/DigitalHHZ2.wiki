@@ -6,7 +6,7 @@ The goal of the Digital HHZ 2.0 is to provide a robust IoT environment/infrastru
 
 ![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/master/Doku/Architecture.drawio%20(1).png)
 |:--:|
-| <b>Fig.1 - Architecture</b>|
+| <b>Fig.1 -Sensor Architecture</b>|
 
 Based on this, a machine learning pipeline was developed, which allows AI models to be trained and applied automatically with the data obtained from the sensors. This machine learning pipeline works with typical software engineering methods such as CI/CD, versioning, documentation, logging and monitoring. Additionally, the explainability of the models is addressed. Figure 2 presents an overview of the ML pipeline. 
 
