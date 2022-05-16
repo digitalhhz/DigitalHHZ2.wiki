@@ -4,7 +4,7 @@ The KI-Lab is a room in the HHZ with a particularly high sensor density. Here th
 
 ## The Sensors
 
-![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/main/room_229..png)
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/room_229..png)
 |:--:|
 | <b>Fig.1 - KI-Lab</b>|
 
