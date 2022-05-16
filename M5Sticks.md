@@ -53,7 +53,7 @@ Implements some basic function to print information on the display.
 * [DHT12.h](https://platformio.org/lib/show/5554/DHT12) for temperature and humidity sensor DHT12.
 
 ### Flowchart
-![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/ENV_HAT/ENV_HAT.png)
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/ENV_HAT.png)
 
 ### Firmware
 As shown in the flowchart of the ENV-Hat, the firmware starts to set up the components like the display, GPIOs and the WiFi (set up this, is required for each sensor firmware and is no longer mentioned in the further description). In addition, a new thread will be started, which reads the temperature and humidity data periodically every 30 seconds. 
@@ -75,7 +75,7 @@ In the main thread it is checked if new data is available. If it is, the data wi
 * vibrationSensor.h to setup the GPIO and read the vibration value.
 
 ### Flowchart
-![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/vibration_sensor/vibration_sensor.png)
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/vibration_sensor.png)
 
 ### Firmware
 As shown in the flowchart the first after the default set up is the configuration to read the vibrations. If vibrations are detected, the sensor values will be published over MQTT. If not, the program will sleep for two seconds.
@@ -92,7 +92,7 @@ As shown in the flowchart the first after the default set up is the configuratio
 * WindowContact.h for interrupt button logic.
 
 ### Flowchart
-![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/windowContact/Window_Contact.png)
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Window_Contact.png)
 
 ### Firmware
 
@@ -110,7 +110,7 @@ To detect the change of state of the window contact via interrupt, one to define
 * zx_gesture.h to initialize and read the zx-gesture sensor.
 
 ### Flowchart
-![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/gestureSensor/gesture_sensor.png)
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/gesture_sensor.png)
 
 ### Firmware
 As shown in the flowchart the gesture sensor has to be initialized to define the pins to read the data over I2C. The program checks every 200 ms if some gesture are detected after the initialization. In the current configuration are three gestures defined: 
