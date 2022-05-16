@@ -4,7 +4,7 @@ As a research center for digital transformation, the Herman Hollerith Center (HH
 
 The goal of the Digital HHZ 2.0 is to provide a robust IoT environment/infrastructure as an enabler for IoT and Machine Learning projects, hackathons and theses. In the project, a Smart Labs based on the low-code platform Node-RED, ZigBee and MQTT, was implemented with different sensors and IoT devices. This is shown in Figure 1 as an architectural diagram. 
 
-![](https://github.com/KI-Lab4HHZ/M5Stick4HHZ/blob/master/Doku/Architecture.drawio%20(1).png)
+![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Architecture.drawio.png)
 |:--:|
 | <b>Fig.1 -Sensor Architecture</b>|
 
