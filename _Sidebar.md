@@ -1,4 +1,4 @@
-# DHHZ
+# [DHHZ](https://github.com/digitalhhz/DigitalHHZ2/wiki)
 
 ***
 ## [Sensors and Infrastructure](https://github.com/digitalhhz/DigitalHHZ2/wiki/Sensors-and-Infrastructure)
