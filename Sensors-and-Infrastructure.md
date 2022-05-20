@@ -9,3 +9,5 @@ MQTT was used as the higher-level communication protocol. In order to be able to
 ![](https://github.com/digitalhhz/DigitalHHZ2/blob/master/WikiPictures/Architecture.drawio.png)
 |:--:|
 | <b>Fig.2 - Architecture</b>|
+
+You will find the details of the implementation in the following sections.
