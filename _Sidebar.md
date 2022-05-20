@@ -1,7 +1,7 @@
 # DHHZ
 
 ***
-## [Sensors and Infrastructure](https://github.com/digitalhhz/DigitalHHZ2/wiki#dhhz---digital-transformation-of-the-herman-hollerith-center)
+## [Sensors and Infrastructure](https://github.com/digitalhhz/DigitalHHZ2/wiki/Sensors-and-Infrastructure)
 * ### [KILab](https://github.com/digitalhhz/DigitalHHZ2/wiki/KI-Lab)
 * ### [Database](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database)
 &emsp; &emsp; - [InfluxDB](https://github.com/digitalhhz/DigitalHHZ2/wiki/Database#influxdb)<br />
